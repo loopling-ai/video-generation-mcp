@@ -74,7 +74,7 @@ A clip costs its price a second times its seconds. 5 seconds on Seedance 2.6 Fla
 ask = ["MCPTool(loopling__clip_make)"]
 ```
 
-**On loopling.** Open [Agent connections](https://loopling.ai/settings#agents). Per approval caps each clip and Per day caps the day, in Ink ($1 = 100 Ink). Clips made through agents also stop at $50 a day for each account.
+**On loopling.** After your first clip, [API keys](https://loopling.ai/developers/keys) lists a key named Playground. A spending limit on it stops later clips too.
 
 ## If it does not work
 

@@ -53,8 +53,8 @@
 
 - **先报价。** 每段生成前都有准确报价。问价不收费，扣费不会超过报价。
 - **让应用也问你。** 我们的工具会让助手先问你，但服务器看不到你的回答。请在应用里也设成先询问：[Claude Code](docs/claude-code-video-generation.md#set-what-it-may-spend)、[Codex](docs/codex-video-generation.md#set-what-it-may-spend)、[Cursor](docs/cursor-video-generation.md#set-what-it-may-spend)、[Gemini CLI](docs/gemini-cli-video-generation.md#set-what-it-may-spend)（英文）。
-- **上限由你定。** 在 [Agent connections](https://loopling.ai/settings#agents) 里，每个应用可以单独设：Per approval 是单段上限，Per day 是每天上限，单位是 Ink（1 美元 = 100 Ink）。点 Disconnect 就断开。
-- **每天封顶。** 每个账户通过助手生成的片段，一天最多 50 美元，从 UTC 零点算起。
+- **可以设上限。** 做过第一段视频后，[API keys](https://loopling.ai/developers/keys?lang=zh) 里会有一个叫 Playground 的密钥。给它设一个花费上限，到了就不再生成。
+- **随时断开。** 在 [Agent connections](https://loopling.ai/settings#agents) 里点 Disconnect，这个应用就不能再用你的账户。
 - **失败不收费。** 做出来的片段都收费，不满意也一样。
 - **从 loopling 余额扣。** 在[账单页](https://loopling.ai/developers/billing?lang=zh)充值，首次 10 美元起。可用银行卡，在中国也可用支付宝或微信支付。
 

@@ -42,7 +42,7 @@ A clip costs its price a second times its seconds. 5 seconds on Muse Video 2 cos
 
 **In Gemini CLI.** It asks before it runs a server's tool. For `clip_make`, the tool that makes and charges a clip, choose **Allow once**: the other Allow choices let later clips through without a question. In YOLO mode it asks about nothing.
 
-**On loopling.** Open [Agent connections](https://loopling.ai/settings#agents). Per approval caps each clip and Per day caps the day, in Ink ($1 = 100 Ink). Clips made through agents also stop at $50 a day for each account.
+**On loopling.** After your first clip, [API keys](https://loopling.ai/developers/keys) lists a key named Playground. A spending limit on it stops later clips too.
 
 ## If it does not work
 

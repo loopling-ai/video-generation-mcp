@@ -105,8 +105,8 @@ Our API and Playground have the same prices, and the same volume rates. How they
 
 - **The price comes first.** Your agent gets an exact quote before every clip. A quote costs nothing and makes one clip, and the clip never costs more than its quote.
 - **Let your app ask too.** Our tools tell your agent to ask you before it makes a clip, but our server can't see your yes. Set your app to ask as well: in [Claude Code](docs/claude-code-video-generation.md#set-what-it-may-spend), [Codex](docs/codex-video-generation.md#set-what-it-may-spend), [Cursor](docs/cursor-video-generation.md#set-what-it-may-spend), [Gemini CLI](docs/gemini-cli-video-generation.md#set-what-it-may-spend).
-- **You set the limits.** In [Agent connections](https://loopling.ai/settings#agents), each app has its own: Per approval caps each clip and Per day caps the day, in Ink ($1 = 100 Ink). Disconnect ends its access.
-- **A day has a ceiling.** Clips made through agents stop at $50 a day for each account, counted from 00:00 UTC.
+- **You can set a limit.** After your first clip, [API keys](https://loopling.ai/developers/keys) lists a key named Playground. A spending limit on it stops later clips too.
+- **You can end it.** Disconnect in [Agent connections](https://loopling.ai/settings#agents) ends an app's access.
 - **You pay for a clip that is made.** A failed clip costs nothing. A clip you don't like is still charged.
 - **Your loopling balance pays.** You add to it on [Billing](https://loopling.ai/developers/billing), in your own browser. A first top-up starts at $10. Auto top-up, if you turn it on, can refill it from your card.
 

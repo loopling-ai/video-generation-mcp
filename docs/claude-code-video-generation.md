@@ -52,7 +52,7 @@ A clip costs its price a second times its seconds. 5 seconds on Kling 4.5 cost <
 
 The `*` also covers the loopling plugin, and loopling added in Claude's chat.
 
-**On loopling.** Open [Agent connections](https://loopling.ai/settings#agents). Per approval caps each clip and Per day caps the day, in Ink ($1 = 100 Ink). Clips made through agents also stop at $50 a day for each account.
+**On loopling.** After your first clip, [API keys](https://loopling.ai/developers/keys) lists a key named Playground. A spending limit on it stops later clips too.
 
 ## If it does not work
 

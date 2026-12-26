@@ -59,9 +59,9 @@ approval_mode = "prompt"
 
 If you installed the plugin, the first line is `[plugins."video-generation-mcp@video-generation-mcp".mcp_servers.loopling.tools.clip_make]`.
 
-In the ChatGPT desktop app and the IDE extension, also set the control below the message box to **Ask for approval**. Under **Approve for me**, the desktop app's default, an AI reviewer answers for you. With approvals turned off (`approval_policy = "never"`), nobody is asked, so set your limits on loopling.
+In the ChatGPT desktop app and the IDE extension, also set the control below the message box to **Ask for approval**. Under **Approve for me**, the desktop app's default, an AI reviewer answers for you. With approvals turned off (`approval_policy = "never"`), nobody is asked, so set a limit on loopling.
 
-**On loopling.** Open [Agent connections](https://loopling.ai/settings#agents). Per approval caps each clip and Per day caps the day, in Ink ($1 = 100 Ink). Clips made through agents also stop at $50 a day for each account.
+**On loopling.** After your first clip, [API keys](https://loopling.ai/developers/keys) lists a key named Playground. A spending limit on it stops later clips too.
 
 ## If it does not work
 
