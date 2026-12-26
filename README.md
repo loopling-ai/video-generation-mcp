@@ -1,5 +1,7 @@
 # Video generation MCP server for Claude, Claude Code, Codex and Cursor
 
+English · [简体中文](README.zh-CN.md)
+
 This remote MCP server gives Claude, Claude Code, Codex, Cursor and other agents video generation: text to video and image to video, from <!-- prices:start cost model=seedance-2.0-mini resolution=480p seconds=5 -->$0.14<!-- prices:end --> for a 5-second clip (Seedance 2.0 Mini at 480p), sound included.
 
 You ask for a clip in the chat. Your agent gets its exact price first, and our tools tell it to ask you before it makes the clip. It has Seedance, Kling 4.5, MAGI-2, Muse Video 2 and HappyWan.

@@ -26,7 +26,7 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
 
       - name: Ready files, code blocks and links
-        run: python3 scripts/check_examples.py README.md docs/*.md
+        run: python3 scripts/check_examples.py README.md README.zh-CN.md docs/*.md
 
       - name: The skill, against the site's copy
         if: ${{ !cancelled() }}

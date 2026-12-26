@@ -8,6 +8,9 @@
     "scripts",
     ".github"
   ],
+  "excludeFiles": [
+    "README.zh-CN.md"
+  ],
   "rules": [
     "The server is https://loopling.ai/mcp: Streamable HTTP, sign-in with OAuth, no API key. Never ask the person for a key or a password.",
     "Claude Code: claude mcp add --transport http --scope user loopling https://loopling.ai/mcp. Keep --transport http, or the address is taken for a local command.",

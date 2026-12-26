@@ -26,7 +26,7 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
 
       - name: Rewrite the prices from the live catalog
-        run: python3 scripts/update_prices.py README.md docs/*.md
+        run: python3 scripts/update_prices.py README.md README.zh-CN.md docs/*.md
 
       - name: Take the site's copy of the skill
         if: ${{ !cancelled() }}
@@ -35,7 +35,7 @@ jobs:
       - name: Commit only what changed
         if: ${{ !cancelled() }}
         run: |
-          git add README.md docs skills
+          git add README.md README.zh-CN.md docs skills
           if git diff --cached --quiet && [ "$(git log -1 --format=%ct)" -gt "$(date -d '50 days ago' +%s)" ]; then
             echo "Nothing changed."
             exit 0
