@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "loopling": {
+      "type": "http",
+      "url": "https://loopling.ai/mcp"
+    }
+  }
+}

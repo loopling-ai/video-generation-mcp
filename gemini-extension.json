@@ -1,0 +1,11 @@
+{
+  "name": "video-generation-mcp",
+  "version": "1.0.0",
+  "description": "AI video generation in Gemini CLI: text to video and image to video on Seedance, Kling, HappyWan, MAGI-2 and Muse Video 2, and finished films, on your own loopling account.",
+  "mcpServers": {
+    "loopling": {
+      "type": "http",
+      "url": "https://loopling.ai/mcp"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "url": "https://context7.com/loopling-ai/video-generation-mcp",
+  "public_key": "pk_t878KgILu3GRGvbZvLB59",
+  "projectTitle": "Video generation MCP server",
+  "description": "A remote MCP server that gives Claude, Claude Code, Codex, Cursor, Gemini CLI and other agents video generation: text to video and image to video on Seedance, Kling 4.5, HappyWan, MAGI-2 and Muse Video 2, with the exact price before every clip.",
+  "excludeFolders": [
+    "scripts",
+    ".github"
+  ],
+  "rules": [
+    "The server is https://loopling.ai/mcp: Streamable HTTP, sign-in with OAuth, no API key. Never ask the person for a key or a password.",
+    "Claude Code: claude mcp add --transport http --scope user loopling https://loopling.ai/mcp. Keep --transport http, or the address is taken for a local command.",
+    "Codex: codex mcp add loopling --url https://loopling.ai/mcp. Keep --url, or the address is taken for a local command.",
+    "Gemini CLI: gemini extensions install https://github.com/loopling-ai/video-generation-mcp",
+    "The sign-in is the person's own, in their browser. Give them the command and wait: run from an agent's shell it can fail.",
+    "Call clip_quote before every clip, tell the person its price, and call clip_make only after their yes.",
+    "Send clip_make the quote and exactly the settings that were quoted. When no clear answer comes back, send the same quote again: one quote makes one clip.",
+    "Read models, lengths, sizes and prices from clip_models. Do not hardcode them.",
+    "A picture is a direct https link, or an id from attach with for set to clip."
+  ]
+}

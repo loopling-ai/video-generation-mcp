@@ -1,0 +1,32 @@
+{
+  "name": "video-generation-mcp",
+  "version": "1.0.0",
+  "description": "AI video generation in Codex: text to video and image to video on Seedance, Kling, HappyWan, MAGI-2 and Muse Video 2, on your own loopling account.",
+  "author": {
+    "name": "loopling",
+    "url": "https://loopling.ai"
+  },
+  "homepage": "https://loopling.ai/developers",
+  "repository": "https://github.com/loopling-ai/video-generation-mcp",
+  "license": "MIT",
+  "keywords": ["mcp-server", "video-generation", "text-to-video", "image-to-video"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Video generation by loopling",
+    "shortDescription": "Make video clips by asking",
+    "longDescription": "Ask Codex for a video clip from words or from your own picture. The exact price comes first. Clips are made with Seedance, Kling 4.5, HappyWan, MAGI-2 or Muse Video 2 and paid from your loopling balance.",
+    "developerName": "loopling",
+    "category": "Creativity",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "websiteURL": "https://loopling.ai/developers",
+    "privacyPolicyURL": "https://loopling.ai/legal/privacy",
+    "termsOfServiceURL": "https://loopling.ai/legal/terms",
+    "defaultPrompt": [
+      "Price a 5-second clip: a paper boat drifts across a puddle",
+      "Turn my product photo into a 5-second clip, price first"
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

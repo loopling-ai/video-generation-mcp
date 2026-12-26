@@ -1,0 +1,20 @@
+{
+  "name": "video-generation-mcp",
+  "interface": {
+    "displayName": "Video generation by loopling"
+  },
+  "plugins": [
+    {
+      "name": "video-generation-mcp",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+name: Prices and skill
+
+# Once a day, two things are read from loopling's public addresses, with no key and no secret:
+#   the figures between the <!-- prices:start --> and <!-- prices:end --> markers, from https://loopling.ai/v1/models
+#   skills/ai-video, from https://loopling.ai/.well-known/agent-skills/index.json
+# A commit lands only when one of them changed. One that cannot be read fails the run, and never holds the other back.
+# GitHub switches a daily run off after 60 days without a commit, so a repository quiet for 50 gets an empty one.
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: price-tables
+  cancel-in-progress: false
+
+jobs:
+  prices:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+
+      - name: Rewrite the prices from the live catalog
+        run: python3 scripts/update_prices.py README.md docs/*.md
+
+      - name: Take the site's copy of the skill
+        if: ${{ !cancelled() }}
+        run: python3 scripts/check_skill.py --write
+
+      - name: Commit only what changed
+        if: ${{ !cancelled() }}
+        run: |
+          git add README.md docs skills
+          if git diff --cached --quiet && [ "$(git log -1 --format=%ct)" -gt "$(date -d '50 days ago' +%s)" ]; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --allow-empty -m "Prices and skill as https://loopling.ai serves them"
+          git push
