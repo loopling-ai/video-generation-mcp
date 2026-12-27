@@ -93,16 +93,16 @@ One clip or one image at a time, from words, or from words and pictures. A finis
 <!-- prices:start table models=seedance-2.6*,seedance-2.5*,seedance-2.0*,kling-*,* -->
 | Model | `model` | 480p | 720p | 1080p | 2K | 4K | Length |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Seedance 2.6 | `seedance-2.6` | – | $0.1945 | $0.4790 | – | $0.7783 | 4–30 s |
+| Seedance 2.6 | `seedance-2.6` | – | $0.1690 | $0.4790 | – | $0.7783 | 4–30 s |
 | Seedance 2.6 Flash | `seedance-2.6-flash` | $0.0384 | $0.0781 | $0.1571 | – | – | 4–30 s |
 | Seedance 2.5 Flash | `seedance-2.5-flash` | $0.0517 | $0.1164 | – | – | – | 4–30 s |
-| Seedance 2.5 | `seedance-2.5` | $0.0791 | $0.1779 | $0.4378 | – | $0.7035 | 4–30 s |
+| Seedance 2.5 | `seedance-2.5` | $0.0775 | $0.1745 | $0.4150 | – | $0.7035 | 4–30 s |
 | Seedance 2.0 Mini | `seedance-2.0-mini` | $0.0270 | $0.0582 | – | – | – | 4–15 s |
 | Seedance 2.0 | `seedance-2.0` | $0.0541 | $0.1164 | $0.2881 | – | $0.5987 | 4–15 s |
-| Seedance 2.0 Fast | `seedance-2.0-fast` | $0.0433 | $0.0931 | – | – | – | 4–15 s |
+| Seedance 2.0 Fast | `seedance-2.0-fast` | $0.0375 | $0.0810 | – | – | – | 4–15 s |
 | Kling 4.5 | `kling-4.5` | $0.0377 | – | $0.1516 | – | – | 3–45 s |
-| Kling 4.0 | `kling-4.0` | – | $0.1208 | $0.1809 | – | – | 4–30 s |
-| PixVerse V7 | `pixverse-v7` | $0.0273 | $0.0547 | $0.1095 | $0.2053 | – | 4–60 s |
+| Kling 4.0 | `kling-4.0` | – | $0.0905 | $0.1355 | – | – | 4–30 s |
+| PixVerse V7 | `pixverse-v7` | $0.0270 | $0.0540 | $0.1080 | $0.2025 | – | 4–60 s |
 | Gemini Omni 1.2 Flash | `omni-1.2-flash` | – | $0.0535 | $0.0802 | – | $0.1605 | 3–15 s |
 | Muse Video 2 | `muse-video-2` | – | $0.0616 | – | – | – | 4–30 s |
 | HappyWan | `happywan` | $0.0385 | $0.0770 | $0.1540 | – | – | 2–45 s |

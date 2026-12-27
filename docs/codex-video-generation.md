@@ -55,7 +55,7 @@ Codex hands it over, then shows you the shots and the exact price. After your ye
 
 ## What a clip costs
 
-A clip costs its price a second times its seconds. 5 seconds on Seedance 2.6 cost <!-- prices:start clip5 model=seedance-2.6 -->$0.98 at 720p, $2.40 at 1080p and $3.90 at 4K<!-- prices:end -->. A quote costs nothing, and neither does a failed clip. Every model, size and length: [what it can make](../README.md#what-it-can-make).
+A clip costs its price a second times its seconds. 5 seconds on Seedance 2.6 cost <!-- prices:start clip5 model=seedance-2.6 -->$0.85 at 720p, $2.40 at 1080p and $3.90 at 4K<!-- prices:end -->. A quote costs nothing, and neither does a failed clip. Every model, size and length: [what it can make](../README.md#what-it-can-make).
 
 ## Set what it may spend
 
