@@ -41,7 +41,7 @@
 先告诉我价格，再把图片存进 public/。
 ```
 
-让自己的图片，或者刚做好的那张动起来（<!-- prices:start cost model=kling-4.5 resolution=1080p seconds=5 -->$0.76<!-- prices:end -->）：
+让自己的图片，或者刚做好的那张动起来（<!-- prices:start cost model=kling-4.5 resolution=1080p seconds=5 -->$0.70<!-- prices:end -->）：
 
 ```text
 把 public/product.jpg 当首帧，用 Kling 4.5 做一段 5 秒、1080p 的视频。

@@ -32,7 +32,7 @@ The camera moves in slowly; the rest stays as it is.
 Tell me the price first, then save the clip as public/product.mp4.
 ```
 
-This one costs <!-- prices:start cost model=kling-4.5 resolution=1080p seconds=5 -->$0.76<!-- prices:end -->. Claude Code uploads the picture through a one-time link, or gives you the link to do it yourself. JPEG, PNG and WebP work.
+This one costs <!-- prices:start cost model=kling-4.5 resolution=1080p seconds=5 -->$0.70<!-- prices:end -->. Claude Code uploads the picture through a one-time link, or gives you the link to do it yourself. JPEG, PNG and WebP work.
 
 ## Make a whole film from your script
 
@@ -45,7 +45,7 @@ Claude Code hands it over, then shows you the shots and the exact price. After y
 
 ## What a clip costs
 
-A clip costs its price a second times its seconds. 5 seconds on Kling 4.5 cost <!-- prices:start clip5 model=kling-4.5 -->$0.19 at 480p and $0.76 at 1080p<!-- prices:end -->. A quote costs nothing, and neither does a failed clip. Every model, size and length: [what it can make](../README.md#what-it-can-make).
+A clip costs its price a second times its seconds. 5 seconds on Kling 4.5 cost <!-- prices:start clip5 model=kling-4.5 -->$0.15 at 480p and $0.70 at 1080p<!-- prices:end -->. A quote costs nothing, and neither does a failed clip. Every model, size and length: [what it can make](../README.md#what-it-can-make).
 
 ## Set what it may spend
 

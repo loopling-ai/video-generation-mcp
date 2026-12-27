@@ -69,7 +69,7 @@ a red paper boat on a rainy street at dusk.
 Tell me the price first, then save it in public/.
 ```
 
-Move a picture of your own, or the one it just made (<!-- prices:start cost model=kling-4.5 resolution=1080p seconds=5 -->$0.76<!-- prices:end -->):
+Move a picture of your own, or the one it just made (<!-- prices:start cost model=kling-4.5 resolution=1080p seconds=5 -->$0.70<!-- prices:end -->):
 
 ```text
 Make public/product.jpg the first frame of a 5-second clip on Kling 4.5 at 1080p.
@@ -100,7 +100,7 @@ One clip or one image at a time, from words, or from words and pictures. A finis
 | Seedance 2.0 Mini | `seedance-2.0-mini` | $0.0270 | $0.0582 | – | – | – | 4–15 s |
 | Seedance 2.0 | `seedance-2.0` | $0.0541 | $0.1164 | $0.2881 | – | $0.5987 | 4–15 s |
 | Seedance 2.0 Fast | `seedance-2.0-fast` | $0.0375 | $0.0810 | – | – | – | 4–15 s |
-| Kling 4.5 | `kling-4.5` | $0.0377 | – | $0.1516 | – | – | 3–45 s |
+| Kling 4.5 | `kling-4.5` | $0.0295 | – | $0.1398 | – | – | 3–45 s |
 | Kling 4.0 | `kling-4.0` | – | $0.0905 | $0.1355 | – | – | 4–30 s |
 | PixVerse V7 | `pixverse-v7` | $0.0270 | $0.0540 | $0.1080 | $0.2025 | – | 4–60 s |
 | Gemini Omni 1.2 Flash | `omni-1.2-flash` | – | $0.0535 | $0.0802 | – | $0.1605 | 3–15 s |
@@ -110,7 +110,7 @@ One clip or one image at a time, from words, or from words and pictures. A finis
 
 US dollars per second of video, pay as you go, audio included. From [`/v1/models`](https://loopling.ai/v1/models), read on December 27, 2026.
 
-From January 1, 2027, 00:00 UTC, Kling 4.5 costs $0.0508 a second at 480p and $0.1894 at 1080p, and Muse Video 2 costs $0.0840 a second at 720p.
+From January 1, 2027, 00:00 UTC, Muse Video 2 costs $0.0800 a second at 720p.
 <!-- prices:end -->
 
 ### Image models
