@@ -1,10 +1,10 @@
-# 视频生成 MCP 服务器：Claude Code、Codex、Cursor 里直接用
+# 视频和图片生成 MCP 服务器：Claude Code、Codex、Cursor 里直接用
 
 [English](README.md) · 简体中文
 
-这个远程 MCP 服务器让 Claude、Claude Code、Codex、Cursor 等 AI 助手能生成视频：文字生成视频、图片生成视频，5 秒一段 <!-- prices:start cost model=seedance-2.0-mini resolution=480p seconds=5 -->$0.14<!-- prices:end --> 起（Seedance 2.0 Mini，480p），含声音。
+这个远程 MCP 服务器让 Claude、Claude Code、Codex、Cursor 等 AI 助手能生成视频和图片：文字生成视频、图片生成视频，5 秒一段 <!-- prices:start cost model=seedance-2.0-mini resolution=480p seconds=5 -->$0.14<!-- prices:end --> 起（Seedance 2.0 Mini，480p），含声音；图片一张 <!-- prices:start image model=seedream-5.0-flash size=2K -->$0.0138<!-- prices:end --> 起（Seedream 5.0 Flash）。
 
-在对话里说要什么就行。助手先给出这一段的准确价格，我们的工具会让它问过你再生成。可选 Seedance、可灵 Kling 4.5、MAGI-2、Muse Video 2 和 HappyWan。也能按你的剧本拍[一整部片子](#能做一整部片子吗)。
+在对话里说要什么就行。助手先给出准确价格，我们的工具会让它问过你再生成。视频可选 Seedance、可灵 Kling 4.5 和 4.0、PixVerse V7、Gemini Omni 1.2 Flash、HappyWan 和 MAGI-2，图片可选 Nano Banana 3 和 Seedream。也能按你的剧本拍[一整部片子](#能做一整部片子吗)。
 
 服务器由 loopling 托管：添加地址 `https://loopling.ai/mcp`，在浏览器里登录 loopling，不需要 API Key。
 
@@ -33,7 +33,15 @@
 雨中，一只纸船漂过水洼。
 ```
 
-让自己的图片动起来（<!-- prices:start cost model=kling-4.5 resolution=1080p seconds=5 -->$0.76<!-- prices:end -->）：
+做一张图片（<!-- prices:start image model=nano-banana-3 size=1K -->$0.0258<!-- prices:end -->）：
+
+```text
+用 Nano Banana 3 给落地页最上面做一张 1K、16:9 的图片：
+黄昏，下过雨的街道，水面上漂着一只红色纸船。
+先告诉我价格，再把图片存进 public/。
+```
+
+让自己的图片，或者刚做好的那张动起来（<!-- prices:start cost model=kling-4.5 resolution=1080p seconds=5 -->$0.76<!-- prices:end -->）：
 
 ```text
 把 public/product.jpg 当首帧，用 Kling 4.5 做一段 5 秒、1080p 的视频。
@@ -48,30 +56,24 @@
 开拍前先给我看分镜和价格。
 ```
 
-先比较，再选（问价不花钱）：
-
-```text
-一段 10 秒、1080p 的竖屏视频，用 Seedance 2.6、Kling 4.5 和 MAGI-2 各要多少钱？
-```
-
-每个模型的尺寸、时长和每秒价格：[模型与价格](https://loopling.ai/developers/docs/models?lang=zh)。
+每个视频和图片模型的尺寸、时长和价格：[模型与价格](https://loopling.ai/developers/docs/models?lang=zh)。
 
 ## 怎么花钱，怎么控制
 
-- **先报价。** 每段生成前都有准确报价。问价不收费，扣费不会超过报价。片子的脚本和它的准确报价也不收费。
-- **让应用也问你。** 生成片段或开拍前，我们的工具都会让助手先问你，但服务器看不到你的回答。请在应用里也设成先询问：[Claude Code](docs/claude-code-video-generation.md#set-what-it-may-spend)、[Codex](docs/codex-video-generation.md#set-what-it-may-spend)、[Cursor](docs/cursor-video-generation.md#set-what-it-may-spend)、[Gemini CLI](docs/gemini-cli-video-generation.md#set-what-it-may-spend)（英文）。在 Claude 对话里，打开 loopling 连接器的 Permissions 页，给 `clip_make` 和 `start_filming` 选 “Always ask”（看你的套餐有没有这一项）。
-- **可以设上限。** 做过第一段视频或第一部片子后，[API keys](https://loopling.ai/developers/keys?lang=zh) 里会有一个叫 Playground 的密钥。给它设一个花费上限，到了就不再生成片段，也不再从余额拍片。
+- **先报价。** 每段视频、每张图片生成前都有准确报价。问价不收费，扣费不会超过报价。片子的脚本和它的准确报价也不收费。
+- **让应用也问你。** 生成或开拍前，我们的工具都会让助手先问你，但服务器看不到你的回答。请在应用里也设成先询问：[Claude Code](docs/claude-code-video-generation.md#set-what-it-may-spend)、[Codex](docs/codex-video-generation.md#set-what-it-may-spend)、[Cursor](docs/cursor-video-generation.md#set-what-it-may-spend)、[Gemini CLI](docs/gemini-cli-video-generation.md#set-what-it-may-spend)（英文）。在 Claude 对话里，打开 loopling 连接器的 Permissions 页，给 `clip_make` 和 `start_filming` 选 “Always ask”（看你的套餐有没有这一项）。
+- **可以设上限。** 做过第一段视频、第一张图片或第一部片子后，[API keys](https://loopling.ai/developers/keys?lang=zh) 里会有一个叫 Playground 的密钥。给它设一个花费上限，到了就不再生成视频和图片，也不再从余额拍片。
 - **随时断开。** 在 [Agents 页面](https://loopling.ai/account/agents?lang=zh)点 Disconnect，这个应用就不能再用你的账户。
-- **失败不收费。** 做出来的片段都收费，不满意也一样。片子中途停下，只收已经拍好的秒数；拍完以后，重新剪辑、换音乐、换配音、改字幕都免费。
+- **失败不收费。** 做出来的视频和图片都收费，不满意也一样。片子中途停下，只收已经拍好的秒数；拍完以后，重新剪辑、换音乐、换配音、改字幕都免费。
 - **从 loopling 余额扣。** 拍片先用 loopling 1.1 的额度，再用余额。在[账单页](https://loopling.ai/developers/billing?lang=zh)充值，首次 10 美元起。可用银行卡，在中国也可用支付宝或微信支付。
 
 ## 工具
 
 | 工具 | 作用 |
 | --- | --- |
-| `clip_models` | 列出模型、各自能接收什么、每秒价格 |
-| `clip_quote` | 给出一段视频的准确价格，不收费 |
-| `clip_make` | 按你同意的价格生成这一段，并扣费 |
+| `clip_models` | 列出视频和图片模型、各自能接收什么、价格 |
+| `clip_quote` | 给出一段视频或一张图片的准确价格，不收费 |
+| `clip_make` | 按你同意的价格生成这段视频或这张图片，并扣费 |
 | `clip_get` | 查进度，做好后给出链接，7 天有效，过期再要一个 |
 | `write_script` | 写出片子的脚本和准确报价，不拍摄 |
 | `show_film` | 先给你看脚本，再看拍摄进度，最后是成片 |
@@ -89,6 +91,10 @@
 
 能，给它加上视频模型就行：用上面那一行添加这个服务器，登录，然后在对话里说。它先报价，也能把做好的视频存进你的项目。一步步的说明：[Claude Code video generation](docs/claude-code-video-generation.md)（英文）。
 
+### Claude Code 能生成图片吗？
+
+能，还是这个服务器：用 Nano Banana 3 或 Seedream，从文字生成，或者从你自己的图片改。它先报价，也能把图片存进你的项目，或者直接当成视频的首帧。
+
 ### 能把图片变成视频吗？
 
 能。图片可以当首帧，也可以让图里的人物或产品出现在视频里。Kling 4.5 只支持前一种，MAGI-2 只支持后一种。把图片的直链或文件给助手，JPEG、PNG、WebP 都行。价格和文字生成视频一样。
@@ -99,7 +105,7 @@
 
 ### 可以直接调 API 吗？
 
-可以，用 API Key，余额通用。API 还支持视频和音频输入、续写和编辑，模型也更多：从[快速开始](https://loopling.ai/developers/docs/quickstart?lang=zh)看起。
+可以，用 API Key，余额通用。API 还支持视频和音频输入、续写和编辑：从[快速开始](https://loopling.ai/developers/docs/quickstart?lang=zh)看起。
 
 ## 许可
 

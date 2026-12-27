@@ -7,7 +7,7 @@ The exact price comes first, from <!-- prices:start cost model=seedance-2.0-mini
 gemini extensions install https://github.com/loopling-ai/video-generation-mcp
 ```
 
-Gemini CLI shows what the extension holds and asks before it installs it: answer `y`. The extension holds loopling's remote MCP server and a skill, which tells Gemini how to choose a model and write the prompt, and to ask you before it pays. It makes clips from words and from pictures, with Seedance, Kling 4.5, MAGI-2, Muse Video 2 and HappyWan.
+Gemini CLI shows what the extension holds and asks before it installs it: answer `y`. The extension holds loopling's remote MCP server and a skill, which tells Gemini how to choose a model and write the prompt, and to ask you before it pays. It makes clips from words and from pictures, with Seedance, Kling 4.5 and 4.0, PixVerse V7, Gemini Omni 1.2 Flash, HappyWan and MAGI-2, and images with Nano Banana 3 and Seedream.
 
 If you have the `loopling` extension, you have this server already.
 
@@ -19,10 +19,11 @@ If you have the `loopling` extension, you have this server already.
 ## Ask for a first clip
 
 ```text
-Price an 8-second clip on Muse Video 2: a paper crane unfolds and flies off a desk.
+Price an 8-second clip on Gemini Omni 1.2 Flash at 720p:
+a paper crane unfolds and flies off a desk.
 ```
 
-This one costs <!-- prices:start cost model=muse-video-2 resolution=720p seconds=8 -->$0.50<!-- prices:end -->, at 720p. The first time, Gemini gives you a link to add funds, from $10. Say yes to the price, and it makes the clip and gives you its link, good for 7 days.
+This one costs <!-- prices:start cost model=omni-1.2-flash resolution=720p seconds=8 -->$0.43<!-- prices:end -->. The first time, Gemini gives you a link to add funds, from $10. Say yes to the price, and it makes the clip and gives you its link, good for 7 days.
 
 ## Use your own picture
 
@@ -36,13 +37,13 @@ This one costs <!-- prices:start cost model=seedance-2.6-flash resolution=720p s
 
 ## What a clip costs
 
-A clip costs its price a second times its seconds. 5 seconds on Muse Video 2 cost <!-- prices:start clip5 model=muse-video-2 -->$0.31 at 720p<!-- prices:end -->. A quote costs nothing, and neither does a failed clip. Every model, size and length: [what it can make](../README.md#what-it-can-make).
+A clip costs its price a second times its seconds. 5 seconds on Gemini Omni 1.2 Flash cost <!-- prices:start clip5 model=omni-1.2-flash -->$0.27 at 720p, $0.41 at 1080p and $0.81 at 4K<!-- prices:end -->. A quote costs nothing, and neither does a failed clip. Every model, size and length: [what it can make](../README.md#what-it-can-make).
 
 ## Set what it may spend
 
-**In Gemini CLI.** It asks before it runs a server's tool. For the two tools that charge, `clip_make` for a clip and `start_filming` for a whole film, choose **Allow once**: the other Allow choices let later ones through without a question. In YOLO mode it asks about nothing.
+**In Gemini CLI.** It asks before it runs a server's tool. For the two tools that charge, `clip_make` for a clip or an image and `start_filming` for a whole film, choose **Allow once**: the other Allow choices let later ones through without a question. In YOLO mode it asks about nothing.
 
-**On loopling.** After your first clip or film, [API keys](https://loopling.ai/developers/keys) lists a key named Playground. A spending limit on it stops later clips, and films paid from your balance.
+**On loopling.** After your first clip, image or film, [API keys](https://loopling.ai/developers/keys) lists a key named Playground. A spending limit on it stops later clips and images, and films paid from your balance.
 
 ## If it does not work
 
@@ -70,4 +71,4 @@ gemini extensions uninstall video-generation-mcp
 
 Then press Disconnect on your [Agents page](https://loopling.ai/account/agents), which ends its access to your account. A clip already started is still made and charged; a new film can still be cancelled in the [Playground](https://loopling.ai/studio-1/playground) until its last shot is filmed.
 
-Other apps, every price, and more questions: [Video generation MCP server](../README.md).
+Other apps, every price, and more questions: [Video and image generation MCP server](../README.md).

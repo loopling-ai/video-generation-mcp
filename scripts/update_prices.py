@@ -27,13 +27,16 @@ Kinds:
   cost      model=id resolution=R seconds=N [rate=with_video] [clips=K]
                                      What one clip of N billed seconds costs, rounded up to the cent
                                      (clips=K: K such clips, each rounded up on its own, as they are billed).
+  images    models=M                 Price per image by size, and the reference images each image model takes.
+  image     model=id size=S          What one image of a size costs, pay as you go: `$0.0258`.
   siblings  self=id | prefix-* | none [omit=node,film]
                                      Every other model on the same key, with where its code lives.
   limits    models=M                 What each model takes: resolutions, seconds, frames, references, tasks, sound.
   chars     model=id [with=task]     The longest prompt the model takes, in characters (with=task: beside an
                                      edit or an extend, where the model has those).
 
-M is `all`, or ids and `prefix-*` patterns with commas between them, in the catalog's order for a pattern.
+M is `all`, or ids and `prefix-*` patterns with commas between them, in the catalog's order for a pattern: image
+models in `images`, video models everywhere else.
 
 A model the catalog adds appears in every block whose `models` matches it and every `siblings` block on the
 next run, with no edit here: it links its model page until REPO_OF names a repository for it.
@@ -56,6 +59,7 @@ import urllib.request
 CATALOG_URL = "https://loopling.ai/v1/models"
 USER_AGENT = "loopling-price-tables/1.0 (GitHub Actions; +https://github.com/loopling-ai)"
 RES_ORDER = ["480p", "720p", "1080p", "2k", "4k"]
+SIZE_ORDER = ["1K", "1.5K", "2K", "3K", "4K", "8K"]
 BLOCK = re.compile(r"<!-- prices:start ([^>]*?) -->(.*?)<!-- prices:end -->", re.S)
 DATE_IN_BLOCK = re.compile(r"read on ([A-Z][a-z]+ \d{1,2}, \d{4})")
 
@@ -70,19 +74,29 @@ def fetch_catalog(url: str = CATALOG_URL) -> dict:
         return json.loads(resp.read().decode("utf-8"))
 
 
+PRICED_BY = {"video": "usd_payg_per_second", "image": "usd_payg_per_image"}
+
+
 def models_by_id(catalog: dict) -> dict:
+    """Video models with their price per second and image models with their price per image. An image model priced
+    another way (by its tokens) and a model of any other type are left out."""
     data = catalog.get("data") if isinstance(catalog, dict) else None
     if not isinstance(data, list) or not data:
         raise CatalogError("the catalog has no models")
     out = {}
     for m in data:
-        if m.get("type", "video") != "video":
-            continue  # An image model (nano-banana-3) is priced per image, in its own repository's tables.
-        prices = (m.get("pricing") or {}).get("usd_payg_per_second") or {}
+        key = PRICED_BY.get(m.get("type", "video"))
+        prices = (m.get("pricing") or {}).get(key) or {}
+        if not key or (key == "usd_payg_per_image" and not prices):
+            continue
         if not prices or not all(isinstance(v, (int, float)) and v > 0 for v in prices.values()):
-            raise CatalogError(f"{m.get('id')}: no usable price per second")
+            raise CatalogError(f"{m.get('id')}: no usable price")
         out[m["id"]] = m
     return out
+
+
+def of_type(catalog: dict, kind: str) -> dict:
+    return {i: m for i, m in catalog.items() if m.get("type", "video") == kind}
 
 
 def usd(value: float, places: int = 4) -> str:
@@ -151,6 +165,39 @@ def render_table(models: list[dict], day: str, rate: str = "") -> str:
     note = f"{what}, pay as you go, audio included. " + source_line(day)
     coming = coming_prices(models, key)
     return "\n".join([head, rule, *rows, "", note, *(["", coming] if coming else [])])
+
+
+def reference_images(model: dict) -> str:
+    """How many reference images an image model takes, and what one adds: `up to 10, $0.0061 each`."""
+    most = (model.get("constraints") or {}).get("max_reference_images")
+    if not most:
+        return "–"
+    each = model["pricing"].get("usd_payg_per_reference_image") or 0
+    free = model["pricing"].get("included_reference_images") or 0
+    after = "" if not free else " after the first" if free == 1 else f" after the first {free}"
+    return f"up to {most}" + (f", {usd(each)} each{after}" if each else "")
+
+
+def render_images(models: list[dict], day: str) -> str:
+    cols = [s for s in SIZE_ORDER if any(s in m["pricing"]["usd_payg_per_image"] for m in models)]
+    rows = []
+    for m in models:
+        prices = m["pricing"]["usd_payg_per_image"]
+        cells = [usd(prices[s]) if s in prices else "–" for s in cols]
+        rows.append(f"| {m.get('label', m['id'])} | `{m['id']}` | " + " | ".join(cells) + f" | {reference_images(m)} |")
+    return "\n".join([
+        "| Model | `model` | " + " | ".join(cols) + " | Reference images |",
+        "| --- | --- | " + " | ".join("---:" for _ in cols) + " | --- |",
+        *rows, "",
+        "US dollars per image, pay as you go. Together, your images cost their exact sum, rounded up to the cent once. " + source_line(day),
+    ])
+
+
+def render_image(model: dict, size: str) -> str:
+    prices = model["pricing"]["usd_payg_per_image"]
+    if size not in prices:
+        raise CatalogError(f"{model['id']}: no price per image at {size}")
+    return usd(prices[size])
 
 
 def tier_words(start: float) -> str:
@@ -405,6 +452,7 @@ def parse_params(spec: str) -> tuple[str, dict]:
 
 def render_block(spec: str, catalog: dict, day: str) -> str:
     kind, params = parse_params(spec)
+    catalog = of_type(catalog, "image" if kind in ("images", "image") else "video")
 
     def one(model_id: str) -> dict:
         if model_id not in catalog:
@@ -426,6 +474,10 @@ def render_block(spec: str, catalog: dict, day: str) -> str:
 
     if kind == "table":
         return render_table(many(params["models"]), day, params.get("rate", ""))
+    if kind == "images":
+        return render_images(many(params["models"]), day)
+    if kind == "image":
+        return render_image(one(params["model"]), params["size"])
     if kind == "tiers":
         return render_tiers(many(params["models"]), day, params.get("rate", ""))
     if kind == "ladder":

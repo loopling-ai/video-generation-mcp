@@ -1,7 +1,7 @@
 {
   "name": "video-generation-mcp",
   "version": "1.0.0",
-  "description": "AI video generation in Codex: text to video and image to video on Seedance, Kling, HappyWan, MAGI-2 and Muse Video 2, and finished films, on your own loopling account.",
+  "description": "AI video and image generation in Codex: clips with Seedance, Kling, PixVerse, Gemini Omni and MAGI-2, images with Nano Banana 3 and Seedream, and finished films, on your own loopling account.",
   "author": {
     "name": "loopling",
     "url": "https://loopling.ai"
@@ -9,13 +9,13 @@
   "homepage": "https://loopling.ai/developers",
   "repository": "https://github.com/loopling-ai/video-generation-mcp",
   "license": "MIT",
-  "keywords": ["mcp-server", "video-generation", "text-to-video", "image-to-video"],
+  "keywords": ["mcp-server", "video-generation", "image-generation", "text-to-video", "image-to-video", "text-to-image"],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "Video generation by loopling",
-    "shortDescription": "Make video clips by asking",
-    "longDescription": "Ask Codex for a video clip from words or from your own picture. The exact price comes first. Clips are made with Seedance, Kling 4.5, HappyWan, MAGI-2 or Muse Video 2 and paid from your loopling balance.",
+    "displayName": "Video and images by loopling",
+    "shortDescription": "Make video clips and images by asking",
+    "longDescription": "Ask Codex for a video clip or an image, from words or from your own pictures. The exact price comes first. Clips are made with Seedance, Kling 4.5 and 4.0, PixVerse V7, Gemini Omni 1.2 Flash, HappyWan or MAGI-2, images with Nano Banana 3 or Seedream. Your loopling balance pays.",
     "developerName": "loopling",
     "category": "Creativity",
     "capabilities": ["Interactive", "Read", "Write"],
@@ -24,7 +24,8 @@
     "termsOfServiceURL": "https://loopling.ai/legal/terms",
     "defaultPrompt": [
       "Price a 5-second clip: a paper boat drifts across a puddle",
-      "Turn my product photo into a 5-second clip, price first"
+      "Turn my product photo into a 5-second clip, price first",
+      "Make a 16:9 hero image with Nano Banana 3, price first"
     ],
     "composerIcon": "./assets/icon.png",
     "logo": "./assets/icon.png"

@@ -7,7 +7,7 @@ The exact price comes first, from <!-- prices:start cost model=seedance-2.0-mini
 codex mcp add loopling --url https://loopling.ai/mcp
 ```
 
-This adds loopling's remote MCP server to the Codex CLI, the IDE extension and the ChatGPT desktop app: they share one configuration. It makes clips from words and from pictures, with Seedance, Kling 4.5, MAGI-2, Muse Video 2 and HappyWan.
+This adds loopling's remote MCP server to the Codex CLI, the IDE extension and the ChatGPT desktop app: they share one configuration. It makes clips from words and from pictures, with Seedance, Kling 4.5 and 4.0, PixVerse V7, Gemini Omni 1.2 Flash, HappyWan and MAGI-2, and images with Nano Banana 3 and Seedream.
 
 ## Or install the plugin
 
@@ -59,7 +59,7 @@ A clip costs its price a second times its seconds. 5 seconds on Seedance 2.6 cos
 
 ## Set what it may spend
 
-**In Codex.** The Codex CLI asks you before it runs either tool that charges, `clip_make` for a clip and `start_filming` for a whole film, and offers to remember your yes. With these lines in `~/.codex/config.toml` it asks every time:
+**In Codex.** The Codex CLI asks you before it runs either tool that charges, `clip_make` for a clip or an image and `start_filming` for a whole film, and offers to remember your yes. With these lines in `~/.codex/config.toml` it asks every time:
 
 ```toml
 [mcp_servers.loopling.tools.clip_make]
@@ -73,7 +73,7 @@ If you installed the plugin, both names start with `plugins."video-generation-mc
 
 In the ChatGPT desktop app and the IDE extension, also set the control below the message box to **Ask for approval**. Under **Approve for me**, the desktop app's default, an AI reviewer answers for you. With approvals turned off (`approval_policy = "never"`), nobody is asked, so set a limit on loopling.
 
-**On loopling.** After your first clip or film, [API keys](https://loopling.ai/developers/keys) lists a key named Playground. A spending limit on it stops later clips, and films paid from your balance.
+**On loopling.** After your first clip, image or film, [API keys](https://loopling.ai/developers/keys) lists a key named Playground. A spending limit on it stops later clips and images, and films paid from your balance.
 
 ## If it does not work
 
@@ -113,4 +113,4 @@ codex plugin marketplace remove video-generation-mcp
 
 Then press Disconnect on your [Agents page](https://loopling.ai/account/agents), which ends its access to your account. A clip already started is still made and charged; a new film can still be cancelled in the [Playground](https://loopling.ai/studio-1/playground) until its last shot is filmed.
 
-Other apps, every price, and more questions: [Video generation MCP server](../README.md). On our site: [Can Codex make videos?](https://loopling.ai/developers/guides/codex-video-generation).
+Other apps, every price, and more questions: [Video and image generation MCP server](../README.md). On our site: [Can Codex make videos?](https://loopling.ai/developers/guides/codex-video-generation).

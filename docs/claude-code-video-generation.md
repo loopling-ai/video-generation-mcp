@@ -7,7 +7,7 @@ The exact price comes first, from <!-- prices:start cost model=seedance-2.0-mini
 claude mcp add --transport http --scope user loopling https://loopling.ai/mcp
 ```
 
-This adds loopling's remote MCP server for all your projects. It makes clips from words and from pictures, with Seedance, Kling 4.5, MAGI-2, Muse Video 2 and HappyWan.
+This adds loopling's remote MCP server for all your projects. It makes clips from words and from pictures, with Seedance, Kling 4.5 and 4.0, PixVerse V7, Gemini Omni 1.2 Flash, HappyWan and MAGI-2, and images with Nano Banana 3 and Seedream.
 
 ## Sign in
 
@@ -49,7 +49,7 @@ A clip costs its price a second times its seconds. 5 seconds on Kling 4.5 cost <
 
 ## Set what it may spend
 
-**In Claude Code.** Our tools tell Claude to ask you before it makes a clip or films anything. Let Claude Code ask too: with these lines in `~/.claude/settings.json`, it makes no clip and starts no film without asking you, in any permission mode.
+**In Claude Code.** Our tools tell Claude to ask you before it makes or films anything. Let Claude Code ask too: with these lines in `~/.claude/settings.json`, it makes no clip or image and starts no film without asking you, in any permission mode.
 
 ```json
 {
@@ -61,7 +61,7 @@ A clip costs its price a second times its seconds. 5 seconds on Kling 4.5 cost <
 
 The `*` also covers the loopling plugin, and loopling added in Claude's chat.
 
-**On loopling.** After your first clip or film, [API keys](https://loopling.ai/developers/keys) lists a key named Playground. A spending limit on it stops later clips, and films paid from your balance.
+**On loopling.** After your first clip, image or film, [API keys](https://loopling.ai/developers/keys) lists a key named Playground. A spending limit on it stops later clips and images, and films paid from your balance.
 
 ## If it does not work
 
@@ -95,4 +95,4 @@ claude mcp remove loopling --scope user
 
 Then press Disconnect on your [Agents page](https://loopling.ai/account/agents), which ends its access to your account. A clip already started is still made and charged; a new film can still be cancelled in the [Playground](https://loopling.ai/studio-1/playground) until its last shot is filmed.
 
-Other apps, every price, and more questions: [Video generation MCP server](../README.md).
+Other apps, every price, and more questions: [Video and image generation MCP server](../README.md).
