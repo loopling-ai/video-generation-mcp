@@ -108,7 +108,7 @@ One clip or one image at a time, from words, or from words and pictures. A finis
 | HappyWan | `happywan` | $0.0385 | $0.0770 | $0.1540 | – | – | 2–45 s |
 | MAGI-2 | `magi-2` | – | – | $0.0616 | – | – | 4–30 s |
 
-US dollars per second of video, pay as you go, audio included. From [`/v1/models`](https://loopling.ai/v1/models), read on December 27, 2026.
+US dollars per second of video, audio included. From [`/v1/models`](https://loopling.ai/v1/models), read on December 27, 2026.
 
 From January 1, 2027, 00:00 UTC, Muse Video 2 costs $0.0800 a second at 720p.
 <!-- prices:end -->
@@ -125,10 +125,10 @@ From January 1, 2027, 00:00 UTC, Muse Video 2 costs $0.0800 a second at 720p.
 | Seedream 5.0 Lite | `seedream-5.0-lite` | – | – | $0.0269 | – | $0.0269 | up to 6 |
 | Seedream 4.5 | `seedream-4.5` | – | – | $0.0308 | – | $0.0308 | up to 6 |
 
-US dollars per image, pay as you go. Together, your images cost their exact sum, rounded up to the cent once. From [`/v1/models`](https://loopling.ai/v1/models), read on December 27, 2026.
+US dollars per image. Together, your images cost their exact sum, rounded up to the cent once. From [`/v1/models`](https://loopling.ai/v1/models), read on December 27, 2026.
 <!-- prices:end -->
 
-Our API and Playground have the same prices, and the same volume rates. How they compare with the makers' own: [Pricing](https://loopling.ai/developers/pricing).
+Our API and Playground have the same prices. How they compare with the makers' own: [Pricing](https://loopling.ai/developers/pricing).
 
 ## What your agent may spend
 
