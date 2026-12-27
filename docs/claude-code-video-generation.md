@@ -34,25 +34,34 @@ Tell me the price first, then save the clip as public/product.mp4.
 
 This one costs <!-- prices:start cost model=kling-4.5 resolution=1080p seconds=5 -->$0.76<!-- prices:end -->. Claude Code uploads the picture through a one-time link, or gives you the link to do it yourself. JPEG, PNG and WebP work.
 
+## Make a whole film from your script
+
+```text
+Make a film from the script in script.md: 60 seconds, upright, at 720p.
+Show me the shots and the price before anything is filmed.
+```
+
+Claude Code hands it over, then shows you the shots and the exact price. After your yes, loopling 1.1 makes the film: every shot, the voices, the music and the edit. Lengths and prices: [a whole film](../README.md#can-it-make-a-whole-film).
+
 ## What a clip costs
 
 A clip costs its price a second times its seconds. 5 seconds on Kling 4.5 cost <!-- prices:start clip5 model=kling-4.5 -->$0.19 at 480p and $0.76 at 1080p<!-- prices:end -->. A quote costs nothing, and neither does a failed clip. Every model, size and length: [what it can make](../README.md#what-it-can-make).
 
 ## Set what it may spend
 
-**In Claude Code.** Our tools tell Claude to ask you before it makes a clip. Let Claude Code ask too: with these lines in `~/.claude/settings.json`, it makes no clip without asking you, in any permission mode.
+**In Claude Code.** Our tools tell Claude to ask you before it makes a clip or films anything. Let Claude Code ask too: with these lines in `~/.claude/settings.json`, it makes no clip and starts no film without asking you, in any permission mode.
 
 ```json
 {
   "permissions": {
-    "ask": ["mcp__*loopling__clip_make"]
+    "ask": ["mcp__*loopling__clip_make", "mcp__*loopling__start_filming"]
   }
 }
 ```
 
 The `*` also covers the loopling plugin, and loopling added in Claude's chat.
 
-**On loopling.** After your first clip, [API keys](https://loopling.ai/developers/keys) lists a key named Playground. A spending limit on it stops later clips too.
+**On loopling.** After your first clip or film, [API keys](https://loopling.ai/developers/keys) lists a key named Playground. A spending limit on it stops later clips, and films paid from your balance.
 
 ## If it does not work
 
@@ -84,6 +93,6 @@ You have it already. Type `/mcp` and sign in. If it shows as failed there, run t
 claude mcp remove loopling --scope user
 ```
 
-Then press Disconnect in [Agent connections](https://loopling.ai/settings#agents), which ends its access to your account. A clip already started is still made and charged.
+Then press Disconnect on your [Agents page](https://loopling.ai/account/agents), which ends its access to your account. A clip already started is still made and charged; a new film can still be cancelled in the [Playground](https://loopling.ai/studio-1/playground) until its last shot is filmed.
 
 Other apps, every price, and more questions: [Video generation MCP server](../README.md).

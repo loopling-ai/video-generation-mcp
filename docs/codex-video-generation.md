@@ -44,24 +44,36 @@ Tell me the price first, then save the clip as images/chair.mp4.
 
 This one costs <!-- prices:start cost model=magi-2 resolution=1080p seconds=5 -->$0.31<!-- prices:end -->. Codex uploads the picture through a one-time link, or gives you the link to do it yourself. JPEG, PNG and WebP work.
 
+## Make a whole film from your script
+
+```text
+Make a film from the script in script.md: 60 seconds, upright, at 720p.
+Show me the shots and the price before anything is filmed.
+```
+
+Codex hands it over, then shows you the shots and the exact price. After your yes, loopling 1.1 makes the film: every shot, the voices, the music and the edit. Lengths and prices: [a whole film](../README.md#can-it-make-a-whole-film).
+
 ## What a clip costs
 
 A clip costs its price a second times its seconds. 5 seconds on Seedance 2.6 cost <!-- prices:start clip5 model=seedance-2.6 -->$0.98 at 720p, $2.40 at 1080p and $3.90 at 4K<!-- prices:end -->. A quote costs nothing, and neither does a failed clip. Every model, size and length: [what it can make](../README.md#what-it-can-make).
 
 ## Set what it may spend
 
-**In Codex.** The Codex CLI asks you before it runs `clip_make`, the tool that makes and charges a clip, and offers to remember your yes. With these lines in `~/.codex/config.toml` it asks every time:
+**In Codex.** The Codex CLI asks you before it runs either tool that charges, `clip_make` for a clip and `start_filming` for a whole film, and offers to remember your yes. With these lines in `~/.codex/config.toml` it asks every time:
 
 ```toml
 [mcp_servers.loopling.tools.clip_make]
 approval_mode = "prompt"
+
+[mcp_servers.loopling.tools.start_filming]
+approval_mode = "prompt"
 ```
 
-If you installed the plugin, the first line is `[plugins."video-generation-mcp@video-generation-mcp".mcp_servers.loopling.tools.clip_make]`.
+If you installed the plugin, both names start with `plugins."video-generation-mcp@video-generation-mcp".`, as in `[plugins."video-generation-mcp@video-generation-mcp".mcp_servers.loopling.tools.clip_make]`.
 
 In the ChatGPT desktop app and the IDE extension, also set the control below the message box to **Ask for approval**. Under **Approve for me**, the desktop app's default, an AI reviewer answers for you. With approvals turned off (`approval_policy = "never"`), nobody is asked, so set a limit on loopling.
 
-**On loopling.** After your first clip, [API keys](https://loopling.ai/developers/keys) lists a key named Playground. A spending limit on it stops later clips too.
+**On loopling.** After your first clip or film, [API keys](https://loopling.ai/developers/keys) lists a key named Playground. A spending limit on it stops later clips, and films paid from your balance.
 
 ## If it does not work
 
@@ -99,6 +111,6 @@ codex plugin remove video-generation-mcp@video-generation-mcp
 codex plugin marketplace remove video-generation-mcp
 ```
 
-Then press Disconnect in [Agent connections](https://loopling.ai/settings#agents), which ends its access to your account. A clip already started is still made and charged.
+Then press Disconnect on your [Agents page](https://loopling.ai/account/agents), which ends its access to your account. A clip already started is still made and charged; a new film can still be cancelled in the [Playground](https://loopling.ai/studio-1/playground) until its last shot is filmed.
 
 Other apps, every price, and more questions: [Video generation MCP server](../README.md). On our site: [Can Codex make videos?](https://loopling.ai/developers/guides/codex-video-generation).

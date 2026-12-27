@@ -4,7 +4,7 @@ English · [简体中文](README.zh-CN.md)
 
 This remote MCP server gives Claude, Claude Code, Codex, Cursor and other agents video generation: text to video and image to video, from <!-- prices:start cost model=seedance-2.0-mini resolution=480p seconds=5 -->$0.14<!-- prices:end --> for a 5-second clip (Seedance 2.0 Mini at 480p), sound included.
 
-You ask for a clip in the chat. Your agent gets its exact price first, and our tools tell it to ask you before it makes the clip. It has Seedance, Kling 4.5, MAGI-2, Muse Video 2 and HappyWan.
+You ask for a clip in the chat. Your agent gets its exact price first, and our tools tell it to ask you before it makes the clip. It has Seedance, Kling 4.5, MAGI-2, Muse Video 2 and HappyWan. It also makes [whole films](#can-it-make-a-whole-film), from your script.
 
 The server runs on our side: you add one address, `https://loopling.ai/mcp`, and sign in to loopling in your browser. You need no API key.
 
@@ -69,6 +69,13 @@ The camera moves in slowly; the rest stays as it is.
 Tell me the price first, then save the clip as public/product.mp4.
 ```
 
+Make a whole film from your script (60 seconds cost $18 at 720p, $27 at 1080p):
+
+```text
+Make a film from the script in script.md: 60 seconds, upright, at 720p.
+Show me the shots and the price before anything is filmed.
+```
+
 Compare before you choose (a price costs nothing):
 
 ```text
@@ -103,12 +110,12 @@ Our API and Playground have the same prices, and the same volume rates. How they
 
 ## What your agent may spend
 
-- **The price comes first.** Your agent gets an exact quote before every clip. A quote costs nothing and makes one clip, and the clip never costs more than its quote.
-- **Let your app ask too.** Our tools tell your agent to ask you before it makes a clip, but our server can't see your yes. Set your app to ask as well: in [Claude Code](docs/claude-code-video-generation.md#set-what-it-may-spend), [Codex](docs/codex-video-generation.md#set-what-it-may-spend), [Cursor](docs/cursor-video-generation.md#set-what-it-may-spend), [Gemini CLI](docs/gemini-cli-video-generation.md#set-what-it-may-spend).
-- **You can set a limit.** After your first clip, [API keys](https://loopling.ai/developers/keys) lists a key named Playground. A spending limit on it stops later clips too.
-- **You can end it.** Disconnect in [Agent connections](https://loopling.ai/settings#agents) ends an app's access.
-- **You pay for a clip that is made.** A failed clip costs nothing. A clip you don't like is still charged.
-- **Your loopling balance pays.** You add to it on [Billing](https://loopling.ai/developers/billing), in your own browser. A first top-up starts at $10. Auto top-up, if you turn it on, can refill it from your card.
+- **The price comes first.** Your agent gets an exact quote before every clip. A quote costs nothing and makes one clip, and the clip never costs more than its quote. A film's script comes with its exact price, and costs nothing.
+- **Let your app ask too.** Our tools tell your agent to ask you before it makes a clip or films anything, but our server can't see your yes. Set your app to ask as well: in [Claude Code](docs/claude-code-video-generation.md#set-what-it-may-spend), [Codex](docs/codex-video-generation.md#set-what-it-may-spend), [Cursor](docs/cursor-video-generation.md#set-what-it-may-spend), [Gemini CLI](docs/gemini-cli-video-generation.md#set-what-it-may-spend). In Claude's own chat, open the loopling connector and choose “Always ask” for `clip_make` and `start_filming` on its Permissions tab, if your plan has it.
+- **You can set a limit.** After your first clip or film, [API keys](https://loopling.ai/developers/keys) lists a key named Playground. A spending limit on it stops later clips, and films paid from your balance.
+- **You can end it.** Disconnect on your [Agents page](https://loopling.ai/account/agents) ends an app's access.
+- **You pay for what is made.** A clip or a film that fails costs nothing. A clip you don't like is still charged. A film you stop costs the seconds already filmed; on a finished one, a new cut, music, voice or caption is free.
+- **Your loopling balance pays.** Films use your loopling 1.1 credit first. You add to the balance on [Billing](https://loopling.ai/developers/billing), in your own browser. A first top-up starts at $10. Auto top-up, if you turn it on, can refill it from your card.
 
 ## Tools
 
@@ -118,7 +125,15 @@ Our API and Playground have the same prices, and the same volume rates. How they
 | `clip_quote` | Prices one clip exactly. It charges nothing |
 | `clip_make` | Makes the clip whose price you agreed to, and charges it |
 | `clip_get` | Says how the clip is doing, then gives its link, good for 7 days. Ask again for a new one |
-| `attach` | Gives a link to upload your picture for a clip |
+| `write_script` | Writes a film's script and its exact price. It films nothing |
+| `show_film` | Shows the script, how the filming is going, then the film |
+| `change_film` | Takes your notes on a script or on a finished film |
+| `start_filming` | Makes the film whose price you agreed to, and charges it |
+| `cancel_film` | Stops a film. You pay only for the seconds already filmed |
+| `list_films` | Lists your films and where each one stands |
+| `exports` | Takes files out of a finished film: a vertical clip, a still, a cover |
+| `check_balance` | Shows what you can spend on a film |
+| `attach` | Gives a link to upload your picture |
 
 What each tool costs, how paying works, and what is sent: [the server's page](https://github.com/loopling-ai/loopling-plugins/blob/main/mcp/README.md).
 
@@ -150,7 +165,7 @@ Yes. Your picture can be the first frame of the clip, or show a person or a prod
 
 ### Can it make a whole film?
 
-Yes, from 15 seconds to 15 minutes. Ask for it in the same chat. Its price comes before the film is made, and normally its script too. More: [AI film generator API](https://github.com/loopling-ai/ai-film-generator-api) and [loopling 1.1](https://loopling.ai/studio-1), the model that makes it.
+Yes, from 15 seconds to 15 minutes. Give your agent your script, or your whole idea. loopling writes the shots and the exact price, and our tools tell your agent to film nothing before your yes. Then [loopling 1.1](https://loopling.ai/studio-1) makes the film: every shot, the voices, the music and the edit, for $0.30 a second at 720p or $0.45 at 1080p. From your own code, and up to 40 minutes: [AI film generator API](https://github.com/loopling-ai/ai-film-generator-api).
 
 ### Which models does it have?
 

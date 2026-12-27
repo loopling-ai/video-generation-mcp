@@ -40,9 +40,9 @@ A clip costs its price a second times its seconds. 5 seconds on Muse Video 2 cos
 
 ## Set what it may spend
 
-**In Gemini CLI.** It asks before it runs a server's tool. For `clip_make`, the tool that makes and charges a clip, choose **Allow once**: the other Allow choices let later clips through without a question. In YOLO mode it asks about nothing.
+**In Gemini CLI.** It asks before it runs a server's tool. For the two tools that charge, `clip_make` for a clip and `start_filming` for a whole film, choose **Allow once**: the other Allow choices let later ones through without a question. In YOLO mode it asks about nothing.
 
-**On loopling.** After your first clip, [API keys](https://loopling.ai/developers/keys) lists a key named Playground. A spending limit on it stops later clips too.
+**On loopling.** After your first clip or film, [API keys](https://loopling.ai/developers/keys) lists a key named Playground. A spending limit on it stops later clips, and films paid from your balance.
 
 ## If it does not work
 
@@ -68,6 +68,6 @@ You are not signed in yet. Start `gemini` and type `/mcp auth loopling`.
 gemini extensions uninstall video-generation-mcp
 ```
 
-Then press Disconnect in [Agent connections](https://loopling.ai/settings#agents), which ends its access to your account. A clip already started is still made and charged.
+Then press Disconnect on your [Agents page](https://loopling.ai/account/agents), which ends its access to your account. A clip already started is still made and charged; a new film can still be cancelled in the [Playground](https://loopling.ai/studio-1/playground) until its last shot is filmed.
 
 Other apps, every price, and more questions: [Video generation MCP server](../README.md).

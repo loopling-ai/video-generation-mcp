@@ -4,7 +4,7 @@
 
 这个远程 MCP 服务器让 Claude、Claude Code、Codex、Cursor 等 AI 助手能生成视频：文字生成视频、图片生成视频，5 秒一段 <!-- prices:start cost model=seedance-2.0-mini resolution=480p seconds=5 -->$0.14<!-- prices:end --> 起（Seedance 2.0 Mini，480p），含声音。
 
-在对话里说要什么就行。助手先给出这一段的准确价格，我们的工具会让它问过你再生成。可选 Seedance、可灵 Kling 4.5、MAGI-2、Muse Video 2 和 HappyWan。
+在对话里说要什么就行。助手先给出这一段的准确价格，我们的工具会让它问过你再生成。可选 Seedance、可灵 Kling 4.5、MAGI-2、Muse Video 2 和 HappyWan。也能按你的剧本拍[一整部片子](#能做一整部片子吗)。
 
 服务器由 loopling 托管：添加地址 `https://loopling.ai/mcp`，在浏览器里登录 loopling，不需要 API Key。
 
@@ -41,6 +41,13 @@
 先告诉我价格，再把视频存成 public/product.mp4。
 ```
 
+按剧本拍一整部片子（60 秒，720p 是 $18，1080p 是 $27）：
+
+```text
+按 script.md 里的剧本拍一部片子：60 秒，竖屏，720p。
+开拍前先给我看分镜和价格。
+```
+
 先比较，再选（问价不花钱）：
 
 ```text
@@ -51,12 +58,12 @@
 
 ## 怎么花钱，怎么控制
 
-- **先报价。** 每段生成前都有准确报价。问价不收费，扣费不会超过报价。
-- **让应用也问你。** 我们的工具会让助手先问你，但服务器看不到你的回答。请在应用里也设成先询问：[Claude Code](docs/claude-code-video-generation.md#set-what-it-may-spend)、[Codex](docs/codex-video-generation.md#set-what-it-may-spend)、[Cursor](docs/cursor-video-generation.md#set-what-it-may-spend)、[Gemini CLI](docs/gemini-cli-video-generation.md#set-what-it-may-spend)（英文）。
-- **可以设上限。** 做过第一段视频后，[API keys](https://loopling.ai/developers/keys?lang=zh) 里会有一个叫 Playground 的密钥。给它设一个花费上限，到了就不再生成。
-- **随时断开。** 在 [Agent connections](https://loopling.ai/settings#agents) 里点 Disconnect，这个应用就不能再用你的账户。
-- **失败不收费。** 做出来的片段都收费，不满意也一样。
-- **从 loopling 余额扣。** 在[账单页](https://loopling.ai/developers/billing?lang=zh)充值，首次 10 美元起。可用银行卡，在中国也可用支付宝或微信支付。
+- **先报价。** 每段生成前都有准确报价。问价不收费，扣费不会超过报价。片子的脚本和它的准确报价也不收费。
+- **让应用也问你。** 生成片段或开拍前，我们的工具都会让助手先问你，但服务器看不到你的回答。请在应用里也设成先询问：[Claude Code](docs/claude-code-video-generation.md#set-what-it-may-spend)、[Codex](docs/codex-video-generation.md#set-what-it-may-spend)、[Cursor](docs/cursor-video-generation.md#set-what-it-may-spend)、[Gemini CLI](docs/gemini-cli-video-generation.md#set-what-it-may-spend)（英文）。在 Claude 对话里，打开 loopling 连接器的 Permissions 页，给 `clip_make` 和 `start_filming` 选 “Always ask”（看你的套餐有没有这一项）。
+- **可以设上限。** 做过第一段视频或第一部片子后，[API keys](https://loopling.ai/developers/keys?lang=zh) 里会有一个叫 Playground 的密钥。给它设一个花费上限，到了就不再生成片段，也不再从余额拍片。
+- **随时断开。** 在 [Agents 页面](https://loopling.ai/account/agents?lang=zh)点 Disconnect，这个应用就不能再用你的账户。
+- **失败不收费。** 做出来的片段都收费，不满意也一样。片子中途停下，只收已经拍好的秒数；拍完以后，重新剪辑、换音乐、换配音、改字幕都免费。
+- **从 loopling 余额扣。** 拍片先用 loopling 1.1 的额度，再用余额。在[账单页](https://loopling.ai/developers/billing?lang=zh)充值，首次 10 美元起。可用银行卡，在中国也可用支付宝或微信支付。
 
 ## 工具
 
@@ -66,6 +73,14 @@
 | `clip_quote` | 给出一段视频的准确价格，不收费 |
 | `clip_make` | 按你同意的价格生成这一段，并扣费 |
 | `clip_get` | 查进度，做好后给出链接，7 天有效，过期再要一个 |
+| `write_script` | 写出片子的脚本和准确报价，不拍摄 |
+| `show_film` | 先给你看脚本，再看拍摄进度，最后是成片 |
+| `change_film` | 接收你对脚本或成片的修改意见 |
+| `start_filming` | 按你同意的价格拍这部片子，并扣费 |
+| `cancel_film` | 停下一部片子，只收已经拍好的秒数 |
+| `list_films` | 列出你的片子和各自的进度 |
+| `exports` | 从成片里取文件：竖版片段、剧照、封面 |
+| `check_balance` | 看拍片还能花多少 |
 | `attach` | 给出上传图片的链接 |
 
 ## 常见问题
@@ -80,7 +95,7 @@
 
 ### 能做一整部片子吗？
 
-能，15 秒到 15 分钟，在同一个对话里说就行。制作前先报价，通常也会先给你看脚本。
+能，15 秒到 15 分钟。把剧本或完整的想法交给助手，loopling 先写出分镜和准确报价，我们的工具会让助手等你同意了再开拍。然后由 [loopling 1.1](https://loopling.ai/studio-1?lang=zh) 拍完整部片子：每个镜头、配音、音乐和剪辑都在内，720p 每秒 $0.30，1080p 每秒 $0.45。用代码调用，最长 40 分钟：[AI film generator API](https://github.com/loopling-ai/ai-film-generator-api)（英文）。
 
 ### 可以直接调 API 吗？
 

@@ -65,16 +65,16 @@ A clip costs its price a second times its seconds. 5 seconds on Seedance 2.6 Fla
 
 ## Set what it may spend
 
-**In the Cursor app.** Open Settings > Agents > Approvals & Execution, choose **Allowlist**, and keep `clip_make` off the list: Cursor then asks you before every clip. In Auto-review a classifier can allow it for you, and Run Everything asks about nothing.
+**In the Cursor app.** Open Settings > Agents > Approvals & Execution, choose **Allowlist**, and keep `clip_make` and `start_filming` off the list: Cursor then asks you before every clip and every film. In Auto-review a classifier can allow them for you, and Run Everything asks about nothing.
 
-**In `grok`.** It has settings of its own, and in Auto, its default, a classifier can allow a clip for you. With these lines in `~/.grok/config.toml` it asks before every clip, unless you turn on always-approve:
+**In `grok`.** It has settings of its own, and in Auto, its default, a classifier can allow either for you. With these lines in `~/.grok/config.toml` it asks before every clip and every film, unless you turn on always-approve:
 
 ```toml
 [permission]
-ask = ["MCPTool(loopling__clip_make)"]
+ask = ["MCPTool(loopling__clip_make)", "MCPTool(loopling__start_filming)"]
 ```
 
-**On loopling.** After your first clip, [API keys](https://loopling.ai/developers/keys) lists a key named Playground. A spending limit on it stops later clips too.
+**On loopling.** After your first clip or film, [API keys](https://loopling.ai/developers/keys) lists a key named Playground. A spending limit on it stops later clips, and films paid from your balance.
 
 ## If it does not work
 
@@ -98,6 +98,6 @@ Remove loopling under **Customize**, or delete its entry in `mcp.json`. In the t
 grok mcp remove loopling
 ```
 
-Then press Disconnect in [Agent connections](https://loopling.ai/settings#agents), which ends its access to your account. A clip already started is still made and charged.
+Then press Disconnect on your [Agents page](https://loopling.ai/account/agents), which ends its access to your account. A clip already started is still made and charged; a new film can still be cancelled in the [Playground](https://loopling.ai/studio-1/playground) until its last shot is filmed.
 
 Other apps, every price, and more questions: [Video generation MCP server](../README.md).

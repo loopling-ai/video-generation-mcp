@@ -3,7 +3,7 @@
   "url": "https://context7.com/loopling-ai/video-generation-mcp",
   "public_key": "pk_t878KgILu3GRGvbZvLB59",
   "projectTitle": "Video generation MCP server",
-  "description": "A remote MCP server that gives Claude, Claude Code, Codex, Cursor, Gemini CLI and other agents video generation: text to video and image to video on Seedance, Kling 4.5, HappyWan, MAGI-2 and Muse Video 2, with the exact price before every clip.",
+  "description": "A remote MCP server that gives Claude, Claude Code, Codex, Cursor, Gemini CLI and other agents video generation: text to video and image to video on Seedance, Kling 4.5, HappyWan, MAGI-2 and Muse Video 2, and whole films with loopling 1.1, with the exact price before every clip and every film.",
   "excludeFolders": [
     "scripts",
     ".github"
@@ -20,6 +20,7 @@
     "Call clip_quote before every clip, tell the person its price, and call clip_make only after their yes.",
     "Send clip_make the quote and exactly the settings that were quoted. When no clear answer comes back, send the same quote again: one quote makes one clip.",
     "Read models, lengths, sizes and prices from clip_models. Do not hardcode them.",
-    "A picture is a direct https link, or an id from attach with for set to clip."
+    "For a whole film call write_script with all the person wrote, a whole script too, then show_film for the shots and the exact price. Call start_filming only after their yes to that price.",
+    "A picture is a direct https link, or an id from attach."
   ]
 }
