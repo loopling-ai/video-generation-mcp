@@ -49,12 +49,12 @@ A clip costs its price a second times its seconds. 5 seconds on Kling 4.5 cost <
 
 ## Set what it may spend
 
-**In Claude Code.** Our tools tell Claude to ask you before it makes or films anything. Let Claude Code ask too: with these lines in `~/.claude/settings.json`, it makes no clip or image and starts no film without asking you, in any permission mode.
+**In Claude Code.** Our tools tell Claude to ask you before it makes, films or posts anything. Let Claude Code ask too: with these lines in `~/.claude/settings.json`, it makes no clip or image, starts no film and posts none without asking you, in any permission mode.
 
 ```json
 {
   "permissions": {
-    "ask": ["mcp__*loopling__clip_make", "mcp__*loopling__start_filming"]
+    "ask": ["mcp__*loopling__clip_make", "mcp__*loopling__start_filming", "mcp__*loopling__post_film"]
   }
 }
 ```

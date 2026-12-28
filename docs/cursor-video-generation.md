@@ -65,13 +65,13 @@ A clip costs its price a second times its seconds. 5 seconds on Seedance 2.6 Fla
 
 ## Set what it may spend
 
-**In the Cursor app.** Open Settings > Agents > Approvals & Execution, choose **Allowlist**, and keep `clip_make` and `start_filming` off the list: Cursor then asks you before every clip, image and film. In Auto-review a classifier can allow them for you, and Run Everything asks about nothing.
+**In the Cursor app.** Open Settings > Agents > Approvals & Execution, choose **Allowlist**, and keep `clip_make`, `start_filming` and `post_film` off the list: Cursor then asks you before every clip, image and film, and before one goes public. In Auto-review a classifier can allow them for you, and Run Everything asks about nothing.
 
-**In `grok`.** It has settings of its own, and in Auto, its default, a classifier can allow either for you. With these lines in `~/.grok/config.toml` it asks before every clip, image and film, unless you turn on always-approve:
+**In `grok`.** It has settings of its own, and in Auto, its default, a classifier can allow them for you. With these lines in `~/.grok/config.toml` it asks before every clip, image and film, and before one goes public, unless you turn on always-approve:
 
 ```toml
 [permission]
-ask = ["MCPTool(loopling__clip_make)", "MCPTool(loopling__start_filming)"]
+ask = ["MCPTool(loopling__clip_make)", "MCPTool(loopling__start_filming)", "MCPTool(loopling__post_film)"]
 ```
 
 **On loopling.** After your first clip, image or film, [API keys](https://loopling.ai/developers/keys) lists a key named Playground. A spending limit on it stops later clips and images, and films paid from your balance.

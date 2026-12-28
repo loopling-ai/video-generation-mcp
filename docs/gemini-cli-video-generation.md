@@ -41,7 +41,7 @@ A clip costs its price a second times its seconds. 5 seconds on Gemini Omni 1.2 
 
 ## Set what it may spend
 
-**In Gemini CLI.** It asks before it runs a server's tool. For the two tools that charge, `clip_make` for a clip or an image and `start_filming` for a whole film, choose **Allow once**: the other Allow choices let later ones through without a question. In YOLO mode it asks about nothing.
+**In Gemini CLI.** It asks before it runs a server's tool. For `clip_make`, which makes a clip or an image, `start_filming`, which makes a whole film, and `post_film`, which makes a film public, choose **Allow once**: the other Allow choices let later ones through without a question. In YOLO mode it asks about nothing.
 
 **On loopling.** After your first clip, image or film, [API keys](https://loopling.ai/developers/keys) lists a key named Playground. A spending limit on it stops later clips and images, and films paid from your balance.
 

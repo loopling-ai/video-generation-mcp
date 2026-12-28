@@ -59,7 +59,7 @@ A clip costs its price a second times its seconds. 5 seconds on Seedance 2.6 cos
 
 ## Set what it may spend
 
-**In Codex.** The Codex CLI asks you before it runs either tool that charges, `clip_make` for a clip or an image and `start_filming` for a whole film, and offers to remember your yes. With these lines in `~/.codex/config.toml` it asks every time:
+**In Codex.** The Codex CLI asks you before it runs `clip_make`, which makes a clip or an image, `start_filming`, which makes a whole film, or `post_film`, which makes a film public, and offers to remember your yes. With these lines in `~/.codex/config.toml` it asks every time:
 
 ```toml
 [mcp_servers.loopling.tools.clip_make]
@@ -67,9 +67,12 @@ approval_mode = "prompt"
 
 [mcp_servers.loopling.tools.start_filming]
 approval_mode = "prompt"
+
+[mcp_servers.loopling.tools.post_film]
+approval_mode = "prompt"
 ```
 
-If you installed the plugin, both names start with `plugins."video-generation-mcp@video-generation-mcp".`, as in `[plugins."video-generation-mcp@video-generation-mcp".mcp_servers.loopling.tools.clip_make]`.
+If you installed the plugin, each name starts with `plugins."video-generation-mcp@video-generation-mcp".`, as in `[plugins."video-generation-mcp@video-generation-mcp".mcp_servers.loopling.tools.clip_make]`.
 
 In the ChatGPT desktop app and the IDE extension, also set the control below the message box to **Ask for approval**. Under **Approve for me**, the desktop app's default, an AI reviewer answers for you. With approvals turned off (`approval_policy = "never"`), nobody is asked, so set a limit on loopling.
 

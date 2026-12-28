@@ -133,7 +133,7 @@ Our API and Playground have the same prices. How they compare with the makers' o
 ## What your agent may spend
 
 - **The price comes first.** Your agent gets an exact quote before every clip and every image. A quote costs nothing, makes one clip or one image, and is the most you pay for it. A film's script comes with its exact price, and costs nothing.
-- **Let your app ask too.** Our tools tell your agent to ask you before it makes or films anything, but our server can't see your yes. Set your app to ask as well: in [Claude Code](docs/claude-code-video-generation.md#set-what-it-may-spend), [Codex](docs/codex-video-generation.md#set-what-it-may-spend), [Cursor](docs/cursor-video-generation.md#set-what-it-may-spend), [Gemini CLI](docs/gemini-cli-video-generation.md#set-what-it-may-spend). In Claude's own chat, open the loopling connector and choose “Always ask” for `clip_make` and `start_filming` on its Permissions tab, if your plan has it.
+- **Let your app ask too.** Our tools tell your agent to ask you before it makes, films or posts anything, but our server can't see your yes. Set your app to ask as well: in [Claude Code](docs/claude-code-video-generation.md#set-what-it-may-spend), [Codex](docs/codex-video-generation.md#set-what-it-may-spend), [Cursor](docs/cursor-video-generation.md#set-what-it-may-spend), [Gemini CLI](docs/gemini-cli-video-generation.md#set-what-it-may-spend). In Claude's own chat, open the loopling connector and choose “Always ask” for `clip_make`, `start_filming` and `post_film` on its Permissions tab, if your plan has it.
 - **You can set a limit.** After your first clip, image or film, [API keys](https://loopling.ai/developers/keys) lists a key named Playground. A spending limit on it stops later clips and images, and films paid from your balance.
 - **You can end it.** Disconnect on your [Agents page](https://loopling.ai/account/agents) ends an app's access.
 - **You pay for what is made.** A clip, an image or a film that fails costs nothing. A clip or an image you don't like is still charged. A film you stop costs the seconds already filmed; on a finished one, a new cut, music, voice or caption is free.
@@ -154,6 +154,8 @@ Our API and Playground have the same prices. How they compare with the makers' o
 | `cancel_film` | Stops a film. You pay only for the seconds already filmed |
 | `list_films` | Lists your films and where each one stands |
 | `exports` | Takes files out of a finished film: a vertical clip, a still, a cover |
+| `show_community` | Shows which of your films are on [loopling Community](https://loopling.ai/community), and what people read beside each |
+| `post_film` | Posts a finished film there when you ask for it, or takes it down. It costs nothing |
 | `check_balance` | Shows what you can spend on a film |
 | `attach` | Gives a link to upload your picture |
 
@@ -191,7 +193,7 @@ Yes. Your picture can be the first frame of the clip, or show a person or a prod
 
 ### Can it make a whole film?
 
-Yes, from 15 seconds to 15 minutes. Give your agent your script, or your whole idea. loopling writes the shots and the exact price, and our tools tell your agent to film nothing before your yes. Then [loopling 1.1](https://loopling.ai/studio-1) makes the film: every shot, the voices, the music and the edit, for $0.30 a second at 720p or $0.45 at 1080p. Step by step in Claude: [Can Claude make a movie?](https://loopling.ai/guides/claude-ai-movie-maker-mcp) From your own code, and up to 40 minutes: [AI film generator API](https://github.com/loopling-ai/ai-film-generator-api).
+Yes, from 15 seconds to 15 minutes. Give your agent your script, or your whole idea. loopling writes the shots and the exact price, and our tools tell your agent to film nothing before your yes. Then [loopling 1.1](https://loopling.ai/studio-1) makes the film: every shot, the voices, the music and the edit, for $0.30 a second at 720p or $0.45 at 1080p. Ask your agent to post the finished film, and it goes up on [loopling Community](https://loopling.ai/community), where anybody can watch it. Step by step in Claude: [Can Claude make a movie?](https://loopling.ai/guides/claude-ai-movie-maker-mcp) From your own code, and up to 40 minutes: [AI film generator API](https://github.com/loopling-ai/ai-film-generator-api).
 
 ### Which models does it have?
 

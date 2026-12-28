@@ -61,7 +61,7 @@
 ## 怎么花钱，怎么控制
 
 - **先报价。** 每段视频、每张图片生成前都有准确报价。问价不收费，扣费不会超过报价。片子的脚本和它的准确报价也不收费。
-- **让应用也问你。** 生成或开拍前，我们的工具都会让助手先问你，但服务器看不到你的回答。请在应用里也设成先询问：[Claude Code](docs/claude-code-video-generation.md#set-what-it-may-spend)、[Codex](docs/codex-video-generation.md#set-what-it-may-spend)、[Cursor](docs/cursor-video-generation.md#set-what-it-may-spend)、[Gemini CLI](docs/gemini-cli-video-generation.md#set-what-it-may-spend)（英文）。在 Claude 对话里，打开 loopling 连接器的 Permissions 页，给 `clip_make` 和 `start_filming` 选 “Always ask”（看你的套餐有没有这一项）。
+- **让应用也问你。** 生成、开拍或发布前，我们的工具都会让助手先问你，但服务器看不到你的回答。请在应用里也设成先询问：[Claude Code](docs/claude-code-video-generation.md#set-what-it-may-spend)、[Codex](docs/codex-video-generation.md#set-what-it-may-spend)、[Cursor](docs/cursor-video-generation.md#set-what-it-may-spend)、[Gemini CLI](docs/gemini-cli-video-generation.md#set-what-it-may-spend)（英文）。在 Claude 对话里，打开 loopling 连接器的 Permissions 页，给 `clip_make`、`start_filming` 和 `post_film` 选 “Always ask”（看你的套餐有没有这一项）。
 - **可以设上限。** 做过第一段视频、第一张图片或第一部片子后，[API keys](https://loopling.ai/developers/keys?lang=zh) 里会有一个叫 Playground 的密钥。给它设一个花费上限，到了就不再生成视频和图片，也不再从余额拍片。
 - **随时断开。** 在 [Agents 页面](https://loopling.ai/account/agents?lang=zh)点 Disconnect，这个应用就不能再用你的账户。
 - **失败不收费。** 做出来的视频和图片都收费，不满意也一样。片子中途停下，只收已经拍好的秒数；拍完以后，重新剪辑、换音乐、换配音、改字幕都免费。
@@ -82,6 +82,8 @@
 | `cancel_film` | 停下一部片子，只收已经拍好的秒数 |
 | `list_films` | 列出你的片子和各自的进度 |
 | `exports` | 从成片里取文件：竖版片段、剧照、封面 |
+| `show_community` | 看你的哪些片子在 [loopling Community](https://loopling.ai/community?lang=zh) 上，别人能读到什么 |
+| `post_film` | 按你的要求把成片发到那里，或撤下来，不收费 |
 | `check_balance` | 看拍片还能花多少 |
 | `attach` | 给出上传图片的链接 |
 
