@@ -21,6 +21,7 @@
     "Send clip_make the quote and exactly the settings that were quoted. When no clear answer comes back, send the same quote again: one quote makes one clip or one image.",
     "Read models, lengths, sizes and prices from clip_models. Do not hardcode them.",
     "For a whole film call write_script with all the person wrote, a whole script too, then show_film for the shots and the exact price. Call start_filming only after their yes to that price.",
+    "A film is posted on loopling Community, where anybody can watch it, only when the person asks. Call show_community with its film_id, tell them what people will read, and call post_film only after their yes.",
     "A picture is a direct https link, or an id from attach."
   ]
 }
