@@ -22,6 +22,8 @@
 
 登录页是 loopling 自己的：选 Continue with Google 或 Email me a link，再点 Allow。新账户也这样开通。30 天后需要重新登录。
 
+在云端机器上，浏览器登录传不回来，就改用 [API Key](https://loopling.ai/developers/docs/apps?lang=zh#sec-assistants)。
+
 想让助手更会选模型、写提示词，再装上 [`ai-video` Skill](skills/ai-video/SKILL.md)：`npx skills add loopling-ai/video-generation-mcp`
 
 ## 这样说

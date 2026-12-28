@@ -24,6 +24,8 @@ The server runs on our side: you add one address, `https://loopling.ai/mcp`, and
 
 The sign-in is loopling's own page: Continue with Google, or Email me a link, then Allow. A new account starts the same way. You sign in again after 30 days.
 
+On a cloud machine, where a browser sign-in can't come back, use an [API key](https://loopling.ai/developers/docs/apps#sec-assistants) instead.
+
 Already have the [loopling plugin](https://github.com/loopling-ai/loopling-plugins)? It holds this same server, so you need not add it again.
 
 ### With the skill
