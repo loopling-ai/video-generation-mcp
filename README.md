@@ -104,13 +104,14 @@ One clip or one image at a time, from words, or from words and pictures. A finis
 | Seedance 2.0 Fast | `seedance-2.0-fast` | $0.0375 | $0.0810 | – | – | – | 4–15 s |
 | Kling 4.5 | `kling-4.5` | $0.0295 | – | $0.1398 | – | – | 3–45 s |
 | Kling 4.0 | `kling-4.0` | – | $0.0905 | $0.1355 | – | – | 4–30 s |
+| MAGI-2.5 | `magi-2.5` | – | – | $0.0770 | – | – | 4–30 s |
 | PixVerse V7 | `pixverse-v7` | $0.0270 | $0.0540 | $0.1080 | $0.2025 | – | 4–60 s |
 | Gemini Omni 1.2 Flash | `omni-1.2-flash` | – | $0.0535 | $0.0802 | – | $0.1605 | 3–15 s |
 | Muse Video 2 | `muse-video-2` | – | $0.0616 | – | – | – | 4–30 s |
 | HappyWan | `happywan` | $0.0385 | $0.0770 | $0.1540 | – | – | 2–45 s |
 | MAGI-2 | `magi-2` | – | – | $0.0616 | – | – | 4–30 s |
 
-US dollars per second of video, audio included. From [`/v1/models`](https://loopling.ai/v1/models), read on December 27, 2026.
+US dollars per second of video, audio included. From [`/v1/models`](https://loopling.ai/v1/models), read on December 29, 2026.
 
 From January 1, 2027, 00:00 UTC, Muse Video 2 costs $0.0800 a second at 720p.
 <!-- prices:end -->
@@ -127,7 +128,7 @@ From January 1, 2027, 00:00 UTC, Muse Video 2 costs $0.0800 a second at 720p.
 | Seedream 5.0 Lite | `seedream-5.0-lite` | – | – | $0.0269 | – | $0.0269 | up to 6 |
 | Seedream 4.5 | `seedream-4.5` | – | – | $0.0308 | – | $0.0308 | up to 6 |
 
-US dollars per image. Together, your images cost their exact sum, rounded up to the cent once. From [`/v1/models`](https://loopling.ai/v1/models), read on December 27, 2026.
+US dollars per image. Together, your images cost their exact sum, rounded up to the cent once. From [`/v1/models`](https://loopling.ai/v1/models), read on December 29, 2026.
 <!-- prices:end -->
 
 Our API and Playground have the same prices. How they compare with the makers' own: [Pricing](https://loopling.ai/developers/pricing).
