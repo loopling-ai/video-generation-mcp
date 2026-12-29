@@ -67,7 +67,7 @@
 - **可以设上限。** 做过第一段视频、第一张图片或第一部片子后，[API keys](https://loopling.ai/developers/keys?lang=zh) 里会有一个叫 Playground 的密钥。给它设一个花费上限，到了就不再生成视频和图片，也不再从余额拍片。
 - **随时断开。** 在 [Agents 页面](https://loopling.ai/account/agents?lang=zh)点 Disconnect，这个应用就不能再用你的账户。
 - **失败不收费。** 做出来的视频和图片都收费，不满意也一样。片子中途停下，只收已经拍好的秒数；拍完以后，重新剪辑、换音乐、换配音、改字幕都免费。
-- **从 loopling 余额扣。** 拍片先用 loopling 1.1 的额度，再用余额。在[账单页](https://loopling.ai/developers/billing?lang=zh)充值，首次 10 美元起。可用银行卡，在中国也可用支付宝或微信支付。
+- **从 loopling 余额扣。** 拍片先用 loopling 1.1 的额度，再用余额。在[账单页](https://loopling.ai/developers/billing?lang=zh)充值，首次 10 美元起。可用银行卡，在中国也可用微信支付。
 
 ## 工具
 
