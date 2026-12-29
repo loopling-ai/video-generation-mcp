@@ -195,7 +195,7 @@ Yes. Your picture can be the first frame of the clip, or show a person or a prod
 
 ### Can it make a whole film?
 
-Yes, from 15 seconds to 15 minutes. Give your agent your script, or your whole idea. loopling writes the shots and the exact price, and our tools tell your agent to film nothing before your yes. Then [loopling 1.1](https://loopling.ai/studio-1) makes the film: every shot, the voices, the music and the edit, for $0.30 a second at 720p or $0.45 at 1080p. Ask your agent to post the finished film, and it goes up on [loopling Community](https://loopling.ai/community), where anybody can watch it. Step by step in Claude: [Can Claude make a movie?](https://loopling.ai/guides/claude-ai-movie-maker-mcp) From your own code, and up to 40 minutes: [AI film generator API](https://github.com/loopling-ai/ai-film-generator-api).
+Yes, from 15 seconds to 15 minutes. Give your agent your script, or your whole idea. loopling writes the shots and the exact price, and our tools tell your agent to film nothing before your yes. Then [loopling 1.1](https://loopling.ai/loopling-1.1) makes the film: every shot, the voices, the music and the edit, for $0.30 a second at 720p or $0.45 at 1080p. Ask your agent to post the finished film, and it goes up on [loopling Community](https://loopling.ai/community), where anybody can watch it. Step by step in Claude: [Can Claude make a movie?](https://loopling.ai/guides/claude-ai-movie-maker-mcp) From your own code, and up to 40 minutes: [AI film generator API](https://github.com/loopling-ai/ai-film-generator-api).
 
 ### Which models does it have?
 

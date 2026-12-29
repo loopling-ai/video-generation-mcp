@@ -105,7 +105,7 @@
 
 ### 能做一整部片子吗？
 
-能，15 秒到 15 分钟。把剧本或完整的想法交给助手，loopling 先写出分镜和准确报价，我们的工具会让助手等你同意了再开拍。然后由 [loopling 1.1](https://loopling.ai/studio-1?lang=zh) 拍完整部片子：每个镜头、配音、音乐和剪辑都在内，720p 每秒 $0.30，1080p 每秒 $0.45。用代码调用，最长 40 分钟：[AI film generator API](https://github.com/loopling-ai/ai-film-generator-api)（英文）。
+能，15 秒到 15 分钟。把剧本或完整的想法交给助手，loopling 先写出分镜和准确报价，我们的工具会让助手等你同意了再开拍。然后由 [loopling 1.1](https://loopling.ai/loopling-1.1?lang=zh) 拍完整部片子：每个镜头、配音、音乐和剪辑都在内，720p 每秒 $0.30，1080p 每秒 $0.45。用代码调用，最长 40 分钟：[AI film generator API](https://github.com/loopling-ai/ai-film-generator-api)（英文）。
 
 ### 可以直接调 API 吗？
 

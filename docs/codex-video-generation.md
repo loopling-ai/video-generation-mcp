@@ -114,6 +114,6 @@ codex plugin remove video-generation-mcp@video-generation-mcp
 codex plugin marketplace remove video-generation-mcp
 ```
 
-Then press Disconnect on your [Agents page](https://loopling.ai/account/agents), which ends its access to your account. A clip already started is still made and charged; a new film can still be cancelled in the [Playground](https://loopling.ai/studio-1/playground) until its last shot is filmed.
+Then press Disconnect on your [Agents page](https://loopling.ai/account/agents), which ends its access to your account. A clip already started is still made and charged; a new film can still be cancelled in the [Playground](https://loopling.ai/loopling-1.1/playground) until its last shot is filmed.
 
 Other apps, every price, and more questions: [Video and image generation MCP server](../README.md). On our site: [Can Codex make videos?](https://loopling.ai/developers/guides/codex-video-generation).

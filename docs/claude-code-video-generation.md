@@ -93,6 +93,6 @@ You have it already. Type `/mcp` and sign in. If it shows as failed there, run t
 claude mcp remove loopling --scope user
 ```
 
-Then press Disconnect on your [Agents page](https://loopling.ai/account/agents), which ends its access to your account. A clip already started is still made and charged; a new film can still be cancelled in the [Playground](https://loopling.ai/studio-1/playground) until its last shot is filmed.
+Then press Disconnect on your [Agents page](https://loopling.ai/account/agents), which ends its access to your account. A clip already started is still made and charged; a new film can still be cancelled in the [Playground](https://loopling.ai/loopling-1.1/playground) until its last shot is filmed.
 
 Other apps, every price, and more questions: [Video and image generation MCP server](../README.md).
