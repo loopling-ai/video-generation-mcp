@@ -112,8 +112,6 @@ One clip or one image at a time, from words, or from words and pictures. A finis
 | MAGI-2 | `magi-2` | – | – | $0.0616 | – | – | 4–30 s |
 
 US dollars per second of video, audio included. From [`/v1/models`](https://loopling.ai/v1/models), read on December 29, 2026.
-
-From January 1, 2027, 00:00 UTC, Muse Video 2 costs $0.0800 a second at 720p.
 <!-- prices:end -->
 
 ### Image models
