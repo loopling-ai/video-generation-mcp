@@ -121,7 +121,7 @@ From January 1, 2027, 00:00 UTC, Muse Video 2 costs $0.0800 a second at 720p.
 <!-- prices:start images models=all -->
 | Model | `model` | 1K | 1.5K | 2K | 3K | 4K | Reference images |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Nano Banana 3 | `nano-banana-3` | $0.0258 | – | $0.0388 | – | – | up to 14 |
+| Nano Banana 3 | `nano-banana-3` | $0.0258 | – | $0.0388 | – | $0.0870 | up to 14 |
 | Seedream 5.5 | `seedream-5.5` | – | $0.0154 | $0.0269 | $0.0608 | – | up to 10, $0.0061 each |
 | Seedream 5.0 Pro | `seedream-5.0-pro` | – | $0.0346 | $0.0693 | – | – | up to 10, $0.0023 each after the first |
 | Seedream 5.0 Flash | `seedream-5.0-flash` | – | $0.0138 | $0.0138 | – | – | up to 10 |
