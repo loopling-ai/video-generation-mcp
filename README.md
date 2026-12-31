@@ -111,7 +111,7 @@ One clip or one image at a time, from words, or from words and pictures. A finis
 | HappyWan | `happywan` | $0.0385 | $0.0770 | $0.1540 | – | – | 2–45 s |
 | MAGI-2 | `magi-2` | – | – | $0.0616 | – | – | 4–30 s |
 
-US dollars per second of video, audio included. From [`/v1/models`](https://loopling.ai/v1/models), read on December 30, 2026.
+US dollars per second of video, audio included. From [`/v1/models`](https://loopling.ai/v1/models), read on December 31, 2026.
 <!-- prices:end -->
 
 ### Image models
@@ -125,10 +125,8 @@ US dollars per second of video, audio included. From [`/v1/models`](https://loop
 | Seedream 5.5 | `seedream-5.5` | – | $0.0154 | $0.0269 | $0.0608 | – | up to 10, $0.0061 each |
 | Seedream 5.0 Pro | `seedream-5.0-pro` | – | $0.0346 | $0.0693 | – | – | up to 10, $0.0023 each after the first |
 | Seedream 5.0 Flash | `seedream-5.0-flash` | – | $0.0138 | $0.0138 | – | – | up to 10 |
-| Seedream 5.0 Lite | `seedream-5.0-lite` | – | – | $0.0269 | – | $0.0269 | up to 6 |
-| Seedream 4.5 | `seedream-4.5` | – | – | $0.0308 | – | $0.0308 | up to 6 |
 
-US dollars per image. Together, your images cost their exact sum, rounded up to the cent once. From [`/v1/models`](https://loopling.ai/v1/models), read on December 30, 2026.
+US dollars per image. Together, your images cost their exact sum, rounded up to the cent once. From [`/v1/models`](https://loopling.ai/v1/models), read on December 31, 2026.
 <!-- prices:end -->
 
 Our API and Playground have the same prices. How they compare with the makers' own: [Pricing](https://loopling.ai/developers/pricing).
