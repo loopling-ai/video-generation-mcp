@@ -10,7 +10,7 @@ The person makes a key at https://loopling.ai/developers/keys, which opens after
 
 `GET /v1/models` needs no key. Take a model whose `available` is true, and a resolution that is true under `availability.resolutions`. `constraints` holds its lengths, ratios, frames and references.
 
-The price is `pricing.usd_payg_per_second` for that resolution times the seconds, rounded up to a cent. An account with volume pricing pays less; a reference video costs more ([how it is billed](https://loopling.ai/developers/docs/models#sec-billing)). Tell the person the settings and the price, ask, and stop until they answer.
+The price is `pricing.usd_payg_per_second` for that resolution times the seconds, rounded up to a cent. A reference video costs more ([how it is billed](https://loopling.ai/developers/docs/models#sec-billing)). Tell the person the settings and the price, ask, and stop until they answer.
 
 ## Make it once
 
@@ -93,7 +93,7 @@ print(f"{NAME}.mp4, {clip['video'].get('duration_seconds')} s, ${clip['usd_payg_
 | None, `409` or `500` | Not final: the clip may have been accepted | Send the same body under the same `Idempotency-Key`. It answers with that clip and never starts a second |
 | `429` | Too many at once | Wait `Retry-After`, then the same again |
 | `402` | The balance does not cover it | Give the person `top_up_url`, or what `message` says. Then the same again |
-| Another `4xx` | Refused; `message` and `param` say why | Change that. Ask again if the price changed |
+| Another `4xx` | Refused; `message` and `param` say why | Change that. Ask again if the price or a setting they said yes to changed |
 | `502`, `503` | Not made this time | Unless `retryable` is false, wait `Retry-After` and try again under a new `NAME` |
 
 A refused or failed clip is not charged. To change anything, or to try again after a `422`, a `502`, a `503` or a `failed` clip, take a new `NAME`: the old key stays with the old request.
