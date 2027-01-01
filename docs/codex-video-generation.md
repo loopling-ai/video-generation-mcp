@@ -7,7 +7,7 @@ The exact price comes first, from <!-- prices:start cost model=seedance-2.0-mini
 codex mcp add loopling --url https://loopling.ai/mcp
 ```
 
-This adds loopling's remote MCP server to the Codex CLI, the IDE extension and the ChatGPT desktop app: they share one configuration. It makes clips from words and from pictures, with Seedance, Kling 4.5 and 4.0, PixVerse V7, Gemini Omni 1.2 Flash, HappyWan and MAGI-2, and images with Nano Banana 3 and Seedream.
+This adds loopling's remote MCP server to the Codex CLI, the IDE extension and the ChatGPT desktop app: they share one configuration. It makes clips from words and from pictures, with Seedance, Kling 4.5 and 4.0, Wan 3.0, PixVerse V7, Gemini Omni 1.2 Flash, HappyWan and MAGI, and images with Nano Banana 3 and Seedream.
 
 ## Or install the plugin
 

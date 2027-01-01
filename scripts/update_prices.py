@@ -288,6 +288,7 @@ MODEL_PAGE = "https://loopling.ai/developers/models"
 # Where a model's examples live. The catalog does not say, so it is kept here; the first pattern that matches wins.
 # A model with no entry links its model page, so a new one is listed the day the catalog lists it.
 REPO_OF = (
+    ("wan-3.0", "wan-3.0-api"),
     ("seedance-2.6*", "seedance-2.6-api"),
     ("seedance-2.0*", "seedance-2.0-api"),
     ("seedance-*", "seedance-2.5-api"),

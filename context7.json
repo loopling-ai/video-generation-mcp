@@ -3,7 +3,7 @@
   "url": "https://context7.com/loopling-ai/video-generation-mcp",
   "public_key": "pk_t878KgILu3GRGvbZvLB59",
   "projectTitle": "Video and image generation MCP server",
-  "description": "A remote MCP server that gives Claude, Claude Code, Codex, Cursor, Gemini CLI and other agents video and image generation: text to video and image to video on Seedance, Kling 4.5 and 4.0, PixVerse V7, Gemini Omni 1.2 Flash, HappyWan and MAGI-2, images with Nano Banana 3 and Seedream, and whole films with loopling 1.1, with the exact price before each one.",
+  "description": "A remote MCP server that gives Claude, Claude Code, Codex, Cursor, Gemini CLI and other agents video and image generation: text to video and image to video on Seedance, Kling 4.5 and 4.0, Wan 3.0, PixVerse V7, Gemini Omni 1.2 Flash, HappyWan and MAGI, images with Nano Banana 3 and Seedream, and whole films with loopling 1.1, with the exact price before each one.",
   "excludeFolders": [
     "scripts",
     ".github"

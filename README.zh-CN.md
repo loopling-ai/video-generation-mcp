@@ -4,7 +4,7 @@
 
 这个远程 MCP 服务器让 Claude、Claude Code、Codex、Cursor 等 AI 助手能生成视频和图片：文字生成视频、图片生成视频，5 秒一段 <!-- prices:start cost model=seedance-2.0-mini resolution=480p seconds=5 -->$0.14<!-- prices:end --> 起（Seedance 2.0 Mini，480p），含声音；图片一张 <!-- prices:start image model=seedream-5.0-flash size=2K -->$0.0138<!-- prices:end --> 起（Seedream 5.0 Flash）。
 
-在对话里说要什么就行。助手先给出准确价格，我们的工具会让它问过你再生成。视频可选 Seedance、可灵 Kling 4.5 和 4.0、PixVerse V7、Gemini Omni 1.2 Flash、HappyWan 和 MAGI-2，图片可选 Nano Banana 3 和 Seedream。也能按你的剧本拍[一整部片子](#能做一整部片子吗)。
+在对话里说要什么就行。助手先给出准确价格，我们的工具会让它问过你再生成。视频可选 Seedance、可灵 Kling 4.5 和 4.0、Wan 3.0、PixVerse V7、Gemini Omni 1.2 Flash、HappyWan 和 MAGI，图片可选 Nano Banana 3 和 Seedream。也能按你的剧本拍[一整部片子](#能做一整部片子吗)。
 
 服务器由 loopling 托管：添加地址 `https://loopling.ai/mcp`，在浏览器里登录 loopling，不需要 API Key。
 

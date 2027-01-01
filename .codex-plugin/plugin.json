@@ -15,7 +15,7 @@
   "interface": {
     "displayName": "Video and images by loopling",
     "shortDescription": "Make video clips and images by asking",
-    "longDescription": "Ask Codex for a video clip or an image, from words or from your own pictures. The exact price comes first. Clips are made with Seedance, Kling 4.5 and 4.0, PixVerse V7, Gemini Omni 1.2 Flash, HappyWan or MAGI-2, images with Nano Banana 3 or Seedream. Your loopling balance pays.",
+    "longDescription": "Ask Codex for a video clip or an image, from words or from your own pictures. The exact price comes first. Clips are made with Seedance, Kling 4.5 and 4.0, Wan 3.0, PixVerse V7, Gemini Omni 1.2 Flash, HappyWan or MAGI, images with Nano Banana 3 or Seedream. Your loopling balance pays.",
     "developerName": "loopling",
     "category": "Creativity",
     "capabilities": ["Interactive", "Read", "Write"],

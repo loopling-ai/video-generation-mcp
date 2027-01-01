@@ -4,7 +4,7 @@ English · [简体中文](README.zh-CN.md)
 
 This remote MCP server gives Claude, Claude Code, Codex, Cursor and other agents video and image generation: text to video and image to video, from <!-- prices:start cost model=seedance-2.0-mini resolution=480p seconds=5 -->$0.14<!-- prices:end --> for a 5-second clip with sound (Seedance 2.0 Mini at 480p), and images from <!-- prices:start image model=seedream-5.0-flash size=2K -->$0.0138<!-- prices:end --> each (Seedream 5.0 Flash).
 
-You ask in the chat. Your agent gets the exact price first, and our tools tell it to ask you before it makes anything. For clips it has Seedance, Kling 4.5 and 4.0, PixVerse V7, Gemini Omni 1.2 Flash, HappyWan and MAGI-2; for images, Nano Banana 3 and Seedream. It also makes [whole films](#can-it-make-a-whole-film), from your script.
+You ask in the chat. Your agent gets the exact price first, and our tools tell it to ask you before it makes anything. For clips it has Seedance, Kling 4.5 and 4.0, Wan 3.0, PixVerse V7, Gemini Omni 1.2 Flash, HappyWan and MAGI; for images, Nano Banana 3 and Seedream. It also makes [whole films](#can-it-make-a-whole-film), from your script.
 
 The server runs on our side: you add one address, `https://loopling.ai/mcp`, and sign in to loopling in your browser. You need no API key.
 
@@ -199,7 +199,7 @@ Yes, from 15 seconds to 15 minutes. Give your agent your script, or your whole i
 
 ### Which models does it have?
 
-Every video and image model on our API: Seedance 2.6, 2.5 and 2.0 with their Flash, Fast and Mini versions, Kling 4.5 and 4.0, PixVerse V7, Gemini Omni 1.2 Flash and the rest of [the video models](#video-models), and Nano Banana 3 and Seedream for [images](#image-models). Your agent reads the same list live with `clip_models`.
+Every video and image model on our API: Seedance 2.6, 2.5 and 2.0 with their Flash, Fast and Mini versions, Kling 4.5 and 4.0, Wan 3.0, PixVerse V7, Gemini Omni 1.2 Flash and the rest of [the video models](#video-models), and Nano Banana 3 and Seedream for [images](#image-models). Your agent reads the same list live with `clip_models`.
 
 ### Can I call the API instead?
 

@@ -7,7 +7,7 @@ The exact price comes first, from <!-- prices:start cost model=seedance-2.0-mini
 gemini extensions install https://github.com/loopling-ai/video-generation-mcp
 ```
 
-Gemini CLI shows what the extension holds and asks before it installs it: answer `y`. The extension holds loopling's remote MCP server and a skill, which tells Gemini how to choose a model and write the prompt, and to ask you before it pays. It makes clips from words and from pictures, with Seedance, Kling 4.5 and 4.0, PixVerse V7, Gemini Omni 1.2 Flash, HappyWan and MAGI-2, and images with Nano Banana 3 and Seedream.
+Gemini CLI shows what the extension holds and asks before it installs it: answer `y`. The extension holds loopling's remote MCP server and a skill, which tells Gemini how to choose a model and write the prompt, and to ask you before it pays. It makes clips from words and from pictures, with Seedance, Kling 4.5 and 4.0, Wan 3.0, PixVerse V7, Gemini Omni 1.2 Flash, HappyWan and MAGI, and images with Nano Banana 3 and Seedream.
 
 If you have the `loopling` extension, you have this server already.
 
