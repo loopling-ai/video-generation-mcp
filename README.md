@@ -104,6 +104,7 @@ One clip or one image at a time, from words, or from words and pictures. A finis
 | Seedance 2.0 Fast | `seedance-2.0-fast` | $0.0375 | $0.0810 | – | – | – | 4–15 s |
 | Kling 4.5 | `kling-4.5` | $0.0295 | – | $0.1398 | – | – | 3–45 s |
 | Kling 4.0 | `kling-4.0` | – | $0.0905 | $0.1355 | – | – | 4–30 s |
+| Wan 3.0 | `wan-3.0` | – | $0.0770 | $0.1540 | – | – | 4–15 s |
 | MAGI-2.5 | `magi-2.5` | – | – | $0.0770 | – | – | 4–30 s |
 | PixVerse V7 | `pixverse-v7` | $0.0270 | $0.0540 | $0.1080 | $0.2025 | – | 4–60 s |
 | Gemini Omni 1.2 Flash | `omni-1.2-flash` | – | $0.0535 | $0.0802 | – | $0.1605 | 3–15 s |
