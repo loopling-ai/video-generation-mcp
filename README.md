@@ -100,7 +100,7 @@ One clip or one image at a time, from words, or from words and pictures. A finis
 | Seedance 2.5 Flash | `seedance-2.5-flash` | $0.0517 | $0.1164 | – | – | – | 4–30 s |
 | Seedance 2.5 | `seedance-2.5` | $0.0775 | $0.1745 | $0.4150 | – | $0.7035 | 4–30 s |
 | Seedance 2.0 Mini | `seedance-2.0-mini` | $0.0270 | $0.0582 | – | – | – | 4–15 s |
-| Seedance 2.0 | `seedance-2.0` | $0.0541 | $0.1164 | $0.2881 | – | $0.5987 | 4–15 s |
+| Seedance 2.0 | `seedance-2.0` | $0.0541 | $0.1164 | $0.2881 | – | $0.5980 | 4–15 s |
 | Seedance 2.0 Fast | `seedance-2.0-fast` | $0.0375 | $0.0810 | – | – | – | 4–15 s |
 | Kling 4.5 | `kling-4.5` | $0.0295 | – | $0.1398 | – | – | 3–45 s |
 | Kling 4.0 | `kling-4.0` | – | $0.0905 | $0.1355 | – | – | 4–30 s |
@@ -111,7 +111,7 @@ One clip or one image at a time, from words, or from words and pictures. A finis
 | HappyWan | `happywan` | $0.0385 | $0.0770 | $0.1540 | – | – | 2–45 s |
 | MAGI-2 | `magi-2` | – | – | $0.0616 | – | – | 4–30 s |
 
-US dollars per second of video, audio included. From [`/v1/models`](https://loopling.ai/v1/models), read on December 31, 2026.
+US dollars per second of video, audio included. From [`/v1/models`](https://loopling.ai/v1/models), read on January 1, 2027.
 <!-- prices:end -->
 
 ### Image models
@@ -126,7 +126,7 @@ US dollars per second of video, audio included. From [`/v1/models`](https://loop
 | Seedream 5.0 Pro | `seedream-5.0-pro` | – | $0.0346 | $0.0693 | – | – | up to 10, $0.0023 each after the first |
 | Seedream 5.0 Flash | `seedream-5.0-flash` | – | $0.0138 | $0.0138 | – | – | up to 10 |
 
-US dollars per image. Together, your images cost their exact sum, rounded up to the cent once. From [`/v1/models`](https://loopling.ai/v1/models), read on December 31, 2026.
+US dollars per image. Together, your images cost their exact sum, rounded up to the cent once. From [`/v1/models`](https://loopling.ai/v1/models), read on January 1, 2027.
 <!-- prices:end -->
 
 Our API and Playground have the same prices. How they compare with the makers' own: [Pricing](https://loopling.ai/developers/pricing).
